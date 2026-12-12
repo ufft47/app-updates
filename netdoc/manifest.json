@@ -4,11 +4,11 @@
     "platform":  "windows-x64",
     "version":  "2026.12.13-0607",
     "build":  202612130607,
-    "publishedAt":  "2026-12-12T22:07:13Z",
-    "notes":  "GitHub 發佈：Updater 支援 contents API（raw 備援）",
+    "publishedAt":  "2026-12-12T22:08:01Z",
+    "notes":  "預設更新來源改為 GitHub 通用倉庫（可被環境變數/設定覆寫）",
     "file":  {
                  "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130607/netdoc-202612130607.zip",
                  "size":  12534552,
-                 "sha256":  "cd8b5bce6228712169d7518000b97b82553a0d343b95c8d49d67a39a10b82c1b"
+                 "sha256":  "f098d7e49cde4b658c1c8cadaf7416ab57b67d5dc504e0b8600eaf91154a4f53"
              }
 }
