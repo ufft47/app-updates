@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-0625",
-    "build":  202612130625,
-    "publishedAt":  "2026-12-12T22:25:42Z",
-    "notes":  "OTA 只更新 data（app.so+assets），永不替換 netdoc.exe；套用前檢查 zip 內容",
+    "version":  "2026.12.13-0626",
+    "build":  202612130626,
+    "publishedAt":  "2026-12-12T22:26:23Z",
+    "notes":  "修正 zip 路徑比對（反斜線）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130625/netdoc-202612130625-data.zip",
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130626/netdoc-202612130626-data.zip",
                  "size":  3381994,
-                 "sha256":  "a766fb36e663878e61454b399be48162a8db0151f5eb7884cd48c521315a5b9d"
+                 "sha256":  "c8abc35922de3adcf16129d949b57b467376c9a6e7f22514b6d3dd6d50314c33"
              },
     "full":  {
-                 "url":  "netdoc-202612130625-full.zip",
+                 "url":  "netdoc-202612130626-full.zip",
                  "size":  12534552,
-                 "sha256":  "c0344d4535537e290dc0fb77e0e4c7c14651d4bcda789dae693606f6af07af3a"
+                 "sha256":  "48a53ed81ee554e5a8ae21be920e35954732081ac86219846882fb4029abdb21"
              }
 }
