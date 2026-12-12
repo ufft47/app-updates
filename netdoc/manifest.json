@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-0639",
-    "build":  202612130639,
-    "publishedAt":  "2026-12-12T22:42:58Z",
-    "notes":  "乾淨建置（避免增量快取造成舊程式碼）",
+    "version":  "2026.12.13-0721",
+    "build":  202612130721,
+    "publishedAt":  "2026-12-12T23:25:08Z",
+    "notes":  "修正 PowerShell 呼叫無逾時（曾導致啟動卡死）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130639/netdoc-202612130639-data.zip",
-                 "size":  3387151,
-                 "sha256":  "09f03d1b0c0cc19f236560cd3bc7b8a6e465b86b54028961d751d52480d0841c"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130721/netdoc-202612130721-data.zip",
+                 "size":  3390069,
+                 "sha256":  "06b6e36240196fbdf9cc1a010bd659b4420d0a6bc319aba306924e3677e3a596"
              },
     "full":  {
-                 "url":  "netdoc-202612130639-full.zip",
-                 "size":  12539708,
-                 "sha256":  "3d7076ecb1656875d900396cb9f1d68df1db35d4ecedf9cca6a1a7e27982ed68"
+                 "url":  "netdoc-202612130721-full.zip",
+                 "size":  12542627,
+                 "sha256":  "4e4af3f250e7a4a1905ab9e851bfcc9c276e37448811d408672186ab33770737"
              }
 }
