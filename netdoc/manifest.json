@@ -2,13 +2,13 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-0608",
-    "build":  202612130608,
-    "publishedAt":  "2026-12-12T22:08:43Z",
-    "notes":  "預設更新來源=GitHub 通用倉庫；build 嚴格遞增",
+    "version":  "2026.12.13-0618",
+    "build":  202612130618,
+    "publishedAt":  "2026-12-12T22:18:33Z",
+    "notes":  "測試 GitHub 線上更新（一鍵更新流程）",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130608/netdoc-202612130608.zip",
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130618/netdoc-202612130618.zip",
                  "size":  12534552,
-                 "sha256":  "78169eb9c17d87d95633ac52b10aaa1cbbe6f2ac899dd77969efe0b3bddf571c"
+                 "sha256":  "48b62fd38b3243cd4cec5809977ced5baf9ed57237595458b3a251dfea3adb21"
              }
 }
