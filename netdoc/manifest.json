@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2352",
-    "build":  202612132352,
-    "publishedAt":  "2026-12-13T15:56:26Z",
-    "notes":  "報告上傳：\u003e2MB 自動 gzip（實測 14.9x），遠端存 .gz 並自動解壓；上傳逾時 30s→180s；系統取樣每秒記錄網卡速率（可對時掉速）；移除分析機位址與上傳到分析機按鈕",
+    "version":  "2026.12.14-0001",
+    "build":  202612140001,
+    "publishedAt":  "2026-12-13T16:05:21Z",
+    "notes":  "GitHub 報告同步：傳輸失敗自動重傳（3 次、2/5/10 秒退避，只重試 5xx/429/408）、下載支援 .part 續傳（HTTP Range 206）、批次重跑會跳過已上傳的檔案",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132352/netdoc-202612132352-data.zip",
-                 "size":  3686440,
-                 "sha256":  "caae6534c950999622b2bc5df43ef869a73c8f7c80b9c53c9f43ca671fb4f858"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140001/netdoc-202612140001-data.zip",
+                 "size":  3690975,
+                 "sha256":  "b3e8d9fb84c48153e36cd9ad2cfd904bfccd84317d2b2c2642996d66801b490b"
              },
     "full":  {
-                 "url":  "netdoc-202612132352-full.zip",
-                 "size":  12846429,
-                 "sha256":  "ca54cbe58b7928f458f4f66db1cad0c6f96b15ccb1cad15495c49723e1e54e47"
+                 "url":  "netdoc-202612140001-full.zip",
+                 "size":  12850965,
+                 "sha256":  "e01a016d68de7d595723df038e0222f9d18bda0d233e8520cbf79e6246ea5f75"
              }
 }
