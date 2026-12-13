@@ -1,20 +1,20 @@
 {
-  "schema": 1,
-  "app": "netdoc",
-  "platform": "windows-x64",
-  "version": "2026.12.14-0236",
-  "build": 202612140236,
-  "publishedAt": "2026-12-13T18:39:40Z",
-  "notes": "修正 st_wlist 解析：連線時間是「天:時:分:秒」(00:00:05:23)，原本只吃 3 段導致主機名被污染成 \":23 OPPO-A5-Pro-5G\"；每頁抓取加時間戳避免快取；裝置區塊標示抓取時間",
-  "scope": "data",
-  "file": {
-    "url": "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140236/netdoc-202612140236-data.zip",
-    "size": 3749514,
-    "sha256": "84ad85db40a050a132dff29d174ceb23a00baae69e422d761cb8dfc48e0db1a3"
-  },
-  "full": {
-    "url": "netdoc-202612140236-full.zip",
-    "size": 12909503,
-    "sha256": "bd0e954fc1b198bc1619060867418622f660ad0c2c2cb107f56a357e86fb19cd"
-  }
+    "schema":  1,
+    "app":  "netdoc",
+    "platform":  "windows-x64",
+    "version":  "2026.12.14-0246",
+    "build":  202612140246,
+    "publishedAt":  "2026-12-13T18:50:49Z",
+    "notes":  "測試重試修正",
+    "scope":  "data",
+    "file":  {
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140246/netdoc-202612140246-data.zip",
+                 "size":  3750707,
+                 "sha256":  "a765be2f0b032acb6a10a11b2458d693c9385d6119f5fe3f624c521579f60441"
+             },
+    "full":  {
+                 "url":  "netdoc-202612140246-full.zip",
+                 "size":  12910696,
+                 "sha256":  "0522e6d66d56396e34bf99b999974c43062c6b9d0b18fd65ccceb77e61fc688a"
+             }
 }
