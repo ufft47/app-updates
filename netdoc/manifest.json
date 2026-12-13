@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-1628",
-    "build":  202612131628,
-    "publishedAt":  "2026-12-13T08:32:12Z",
-    "notes":  "新增 QoS（4級分類、程式+目的地規則、SYSTEM helper、延遲惡化才介入）與 QoS 頁；修正：路由器頁/設定頁整合",
+    "version":  "2026.12.13-1652",
+    "build":  202612131652,
+    "publishedAt":  "2026-12-13T08:56:11Z",
+    "notes":  "修正路由器登入三個真機 bug（驗證碼被暖身請求作廢、標頭被拒、keep-alive 連線被關）＋測試污染真實帳密",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131628/netdoc-202612131628-data.zip",
-                 "size":  3629130,
-                 "sha256":  "f521f7ddc8417a2cb705160a0c901c254a06640f10f900b5609f87960d067b2e"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131652/netdoc-202612131652-data.zip",
+                 "size":  3629518,
+                 "sha256":  "10b9b5227b989e515501deb520e8b2628177fe815ab72bd60e16c2841766272d"
              },
     "full":  {
-                 "url":  "netdoc-202612131628-full.zip",
-                 "size":  12781687,
-                 "sha256":  "e2eaaae19c07d20caf20038be45e764c27003190729ab4515e0296d9974d3ded"
+                 "url":  "netdoc-202612131652-full.zip",
+                 "size":  12782076,
+                 "sha256":  "98142f9c22f80d7435de74004833c31a57319161760c53bb81021243f99e399e"
              }
 }
