@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0309",
-    "build":  202612140309,
-    "publishedAt":  "2026-12-13T19:13:01Z",
-    "notes":  "修正「每次掃描都重複記同兩筆變更」：diff 基準改用最近一次掃描（原本固定拿昨天的每日快照）；連續相同變更只記一次；驗證碼對話框加「換一張驗證碼」；登入中顯示心跳狀態（間隔/上次/下次/失敗次數）",
+    "version":  "2026.12.14-0348",
+    "build":  202612140348,
+    "publishedAt":  "2026-12-13T19:51:59Z",
+    "notes":  "變更歷史加入「新裝置加入/離開/改名」（隨機 MAC 不吵、固定 MAC 發通知）；裝置頁同名合併（N 個 MAC 合併標籤）；發佈後自動 git commit；新增 install_local.ps1（固定安裝路徑＋桌面上捷徑改指向）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140309/netdoc-202612140309-data.zip",
-                 "size":  3834711,
-                 "sha256":  "1db6a81adae424440e9ced1c79112d7537192bba238aa7d2b3a03a319c495d48"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140348/netdoc-202612140348-data.zip",
+                 "size":  3839944,
+                 "sha256":  "6e105c9b7457c0647869237891ab2bd6365a26ee8096f4c9c5d1d0183bc0c8c4"
              },
     "full":  {
-                 "url":  "netdoc-202612140309-full.zip",
-                 "size":  12994698,
-                 "sha256":  "f71cb07bf321e8a1d6a9b797c9d7f11b20599a1373ad17dbbdfde91d521b0b62"
+                 "url":  "netdoc-202612140348-full.zip",
+                 "size":  12999934,
+                 "sha256":  "2e74b5b57e966cc5ff76cf42133b6259a77f11e198957241b7a85c18144a8ca6"
              }
 }
