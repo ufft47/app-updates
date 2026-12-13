@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>netdoc 網路診斷報告</title>
+<style>*{box-sizing:border-box}
+body{margin:0;padding:26px 16px 60px;background:#f5f6f8;color:#1f2430;font-family:"Microsoft JhengHei","Segoe UI",sans-serif;font-size:14px;line-height:1.65}
+.wrap{max-width:1060px;margin:0 auto}
+.hdr{background:linear-gradient(135deg,#12263f,#1b3a5c);color:#fff;border-radius:14px;padding:22px 26px;box-shadow:0 6px 18px rgba(18,38,63,.18)}
+.hdr .brand{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8fb6d9}
+.hdr h1{margin:2px 0 10px;font-size:24px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:#c9dcee}
+.sec{background:#fff;border:1px solid #e3e7ee;border-radius:12px;padding:18px 20px;margin-top:16px}
+.sec h2{margin:0 0 12px;font-size:16px;font-weight:600;color:#12263f;border-left:4px solid #1565c0;padding-left:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.card{border:1px solid #e3e7ee;border-left:5px solid #999;border-radius:10px;padding:14px 16px;background:#fcfdff}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{color:#fff;border-radius:999px;padding:1px 10px;font-size:12px}
+.conf{font-size:12px;color:#5c6470}
+.card h3{margin:8px 0 4px;font-size:15px}
+.cause{margin:0 0 8px;color:#404a58;font-size:13px}
+.ev{margin:0 0 8px;padding-left:18px;font-size:13px;color:#404a58}
+.ev li{margin:2px 0}
+.advice{margin:0;font-size:13px;color:#12263f}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th,.tbl td{border-bottom:1px solid #edf0f4;padding:6px 8px;text-align:left;vertical-align:top}
+.tbl th{background:#f7f9fc;color:#5c6470;font-weight:600;font-size:12px}
+.tbl tbody tr:hover{background:#fafbfd}
+.r{text-align:right}
+.bad{color:#c62828}
+.ok{color:#2e7d32}
+.mono{font-family:Consolas,"Courier New",monospace;font-size:12px}
+.chip{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:10px;font-size:12px;color:#5c6470}
+.lg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.chart svg{width:100%;height:auto;display:block}
+.ax{font-size:10px;fill:#8a93a0;font-family:"Segoe UI",sans-serif}
+.note{font-size:12px;color:#5c6470;margin:8px 0 0}
+.empty{color:#8a93a0;font-size:13px;padding:8px 0}
+.grade{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.grade .big{font-size:52px;font-weight:700;line-height:1;padding:10px 22px;border-radius:12px;color:#fff}
+.kv{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:13px;color:#404a58}
+.kv b{color:#12263f}
+.foot{margin-top:18px;font-size:12px;color:#6b7480;line-height:1.8}
+.sub{font-size:13px;margin:14px 0 6px;color:#12263f}
+@media print{body{background:#fff;padding:0}.sec{break-inside:avoid;box-shadow:none}.hdr{box-shadow:none}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="hdr">
+<div class="brand">netdoc</div>
+<h1>網路診斷報告</h1>
+<div class="meta">
+<span>測量時間：2026-12-12 22:26:51</span>
+<span>時長：17.3 秒</span>
+<span>目標數：2</span>
+<span>取樣間隔：250 ms</span>
+<span>樣本數：122</span>
+</div></header>
+<section class="sec"><h2>結論</h2>
+<div class="cards">
+<article class="card" style="border-left-color:#c62828">
+<div class="card-top"><span class="badge" style="background:#c62828">嚴重</span><span class="conf">信心 90%</span></div>
+<h3>網卡回報封包錯誤／丟棄（硬體層證據）</h3>
+<p class="cause">網卡驅動回報錯誤或丟棄，代表封包在「線材—接頭—port」這一段就壞了，不需要再猜 ISP。</p>
+<ul class="ev">
+<li>乙太網路：輸入錯誤 0、輸出錯誤 0、輸入丟棄 1、輸出丟棄 0</li>
+<li>錯誤／丟棄合計 1 次（累計值，持續增加才是問題）</li>
+</ul>
+<p class="advice"><b>建議</b>：依序換：網路線 → switch port → 網卡 port；再更新網卡驅動。若換線後數字仍持續增加，網卡或 switch 可能已故障。</p>
+</article>
+<article class="card" style="border-left-color:#1565c0">
+<div class="card-top"><span class="badge" style="background:#1565c0">資訊</span><span class="conf">信心 76%</span></div>
+<h3>有 2 項設定不符合建議</h3>
+<p class="cause">這些設定單獨不一定造成卡頓，但會放大其他問題（例如省電讓網卡瞬斷、TCP 設定讓重傳變慢）。</p>
+<ul class="ev">
+<li>Nagle 演算法（TcpAckFrequency / TCPNoDelay）：目前「未調整（使用預設）」，建議「保持預設」</li>
+<li>修正指令：Get-ChildItem &#39;HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces&#39; | ForEach-Object { Set-ItemProperty -Path $_.PSPath -Name &#39;TcpAckFrequency&#39; -Value 1 -Type DWord -Force; Set-ItemProperty -Path $_.PSPath -Name &#39;TCPNoDelay&#39; -Value 1 -Type DWord -Force }</li>
+<li>Windows 遊戲模式：目前「未設定（讀不到）」，建議「開啟」</li>
+<li>修正指令：Set-ItemProperty -Path &#39;HKCU:\Software\Microsoft\GameBar&#39; -Name &#39;AutoGameModeEnabled&#39; -Value 1 -Type DWord -Force</li>
+</ul>
+<p class="advice"><b>建議</b>：依上表逐項修正；修正後重新量測一次，比對 spike 數量是否下降。</p>
+</article>
+</div>
+</section>
+<section class="sec"><h2>各目標摘要</h2>
+<table class="tbl"><thead><tr><th>目標</th><th>位址</th><th>群組</th><th class="r">樣本</th><th class="r">最小</th><th class="r">平均</th><th class="r">p95</th><th class="r">最大</th><th class="r">丟包</th><th class="r">抖動</th></tr></thead><tbody><tr><td><span class="chip" style="background:#1565c0"></span>Cloudflare</td><td class="mono">1.1.1.1</td><td>public</td><td class="r">61</td><td class="r">15.0</td><td class="r">23.4</td><td class="r">43.0</td><td class="r">48.0</td><td class="r">0.00%</td><td class="r">6.4</td></tr><tr><td><span class="chip" style="background:#ef6c00"></span>Google DNS</td><td class="mono">8.8.8.8</td><td>public</td><td class="r">61</td><td class="r">14.0</td><td class="r">22.6</td><td class="r">43.0</td><td class="r">49.0</td><td class="r">0.00%</td><td class="r">6.3</td></tr></tbody></table><p class="note">單位：毫秒（ms）；丟包為百分比。p95 表示 95% 的樣本低於此值。</p>
+</section>
+<section class="sec"><h2>RTT 時間序列</h2>
+<div class="chart"><svg viewBox="0 0 1000 260" role="img" aria-label="RTT 時間序列圖"><rect x="58" y="16" width="926" height="210" fill="#fbfcfe" stroke="#e3e7ee"/><line x1="58" y1="226.0" x2="984" y2="226.0" stroke="#eef1f6"/><text x="50" y="230.0" text-anchor="end" class="ax">0</text><line x1="58" y1="173.5" x2="984" y2="173.5" stroke="#eef1f6"/><text x="50" y="177.5" text-anchor="end" class="ax">15</text><line x1="58" y1="121.0" x2="984" y2="121.0" stroke="#eef1f6"/><text x="50" y="125.0" text-anchor="end" class="ax">30</text><line x1="58" y1="68.5" x2="984" y2="68.5" stroke="#eef1f6"/><text x="50" y="72.5" text-anchor="end" class="ax">45</text><line x1="58" y1="16.0" x2="984" y2="16.0" stroke="#eef1f6"/><text x="50" y="20.0" text-anchor="end" class="ax">60</text><text x="58.0" y="248" text-anchor="middle" class="ax">0s</text><text x="289.5" y="248" text-anchor="middle" class="ax">3.8s</text><text x="521.0" y="248" text-anchor="middle" class="ax">7.5s</text><text x="752.5" y="248" text-anchor="middle" class="ax">11.3s</text><text x="984.0" y="248" text-anchor="middle" class="ax">15.1s</text><text x="14" y="26" class="ax">ms</text><path d="M 58.0 173.5 L 73.8 149.0 L 89.4 149.0 L 104.9 135.0 L 120.2 138.5 L 135.3 156.0 L 150.8 152.5 L 166.0 166.5 L 181.5 159.5 L 197.3 142.0 L 212.7 138.5 L 227.9 149.0 L 243.1 166.5 L 258.6 163.0 L 275.3 89.5 L 289.4 170.0 L 304.9 163.0 L 320.2 166.5 L 335.6 166.5 L 351.0 170.0 L 366.5 166.5 L 381.9 166.5 L 398.5 100.0 L 413.0 156.0 L 428.7 142.0 L 443.6 170.0 L 459.0 166.5 L 474.5 170.0 L 490.0 166.5 L 505.5 163.0 L 520.9 170.0 L 536.3 170.0 L 552.4 131.5 L 568.6 86.0 L 582.8 156.0 L 598.1 163.0 L 613.3 170.0 L 629.3 149.0 L 645.6 89.5 L 661.5 65.0 L 676.8 75.5 L 692.0 89.5 L 707.1 107.0 L 722.1 131.5 L 737.0 163.0 L 752.2 173.5 L 767.7 173.5 L 783.4 152.5 L 800.5 58.0 L 815.7 72.0 L 829.9 135.0 L 844.8 170.0 L 860.2 173.5 L 876.5 121.0 L 891.2 170.0 L 907.3 124.5 L 922.7 124.5 L 938.2 117.5 L 952.8 166.5 L 968.5 149.0 L 983.7 159.5 " fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round"/><path d="M 58.4 149.0 L 74.1 131.5 L 89.3 149.0 L 104.9 138.5 L 120.2 142.0 L 135.4 156.0 L 150.8 159.5 L 166.0 173.5 L 181.5 170.0 L 197.3 149.0 L 212.8 145.5 L 228.1 152.5 L 243.2 170.0 L 258.7 173.5 L 275.3 103.5 L 289.4 177.0 L 305.0 170.0 L 320.3 173.5 L 335.7 173.5 L 351.3 166.5 L 366.7 163.0 L 382.1 170.0 L 398.6 107.0 L 413.1 156.0 L 428.8 142.0 L 443.6 173.5 L 459.1 170.0 L 474.6 173.5 L 490.0 170.0 L 505.5 166.5 L 520.9 173.5 L 536.5 166.5 L 552.4 135.0 L 568.6 89.5 L 582.7 163.0 L 598.1 159.5 L 613.4 173.5 L 629.3 149.0 L 645.7 89.5 L 661.5 68.5 L 676.8 72.0 L 691.9 93.0 L 707.0 114.0 L 722.1 135.0 L 737.0 170.0 L 752.3 173.5 L 767.8 170.0 L 783.5 152.5 L 800.7 54.5 L 815.8 75.5 L 830.1 142.0 L 845.0 170.0 L 860.4 173.5 L 876.7 128.0 L 891.3 173.5 L 907.4 131.5 L 923.0 124.5 L 938.6 114.0 L 953.2 166.5 L 969.0 170.0 L 984.0 166.5 " fill="none" stroke="#ef6c00" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+<div class="legend"><span class="lg"><i style="background:#1565c0"></i>Cloudflare</span><span class="lg"><i style="background:#ef6c00"></i>Google DNS</span></div>
+<p class="note">紅點為偵測到的延遲尖峰；線段中斷代表該次探測失敗（逾時）。</p>
+</section>
+<section class="sec"><h2>系統資源（CPU／磁碟）</h2>
+<div class="chart"><svg viewBox="0 0 1000 220" role="img" aria-label="系統資源圖"><rect x="58" y="16" width="926" height="170" fill="#fbfcfe" stroke="#e3e7ee"/><line x1="58" y1="186.0" x2="984" y2="186.0" stroke="#eef1f6"/><text x="50" y="190.0" text-anchor="end" class="ax">0%</text><line x1="58" y1="143.5" x2="984" y2="143.5" stroke="#eef1f6"/><text x="50" y="147.5" text-anchor="end" class="ax">25%</text><line x1="58" y1="101.0" x2="984" y2="101.0" stroke="#eef1f6"/><text x="50" y="105.0" text-anchor="end" class="ax">50%</text><line x1="58" y1="58.5" x2="984" y2="58.5" stroke="#eef1f6"/><text x="50" y="62.5" text-anchor="end" class="ax">75%</text><line x1="58" y1="16.0" x2="984" y2="16.0" stroke="#eef1f6"/><text x="50" y="20.0" text-anchor="end" class="ax">100%</text><text x="58.0" y="208" text-anchor="middle" class="ax">0s</text><text x="289.5" y="208" text-anchor="middle" class="ax">3.5s</text><text x="521.0" y="208" text-anchor="middle" class="ax">7s</text><text x="752.5" y="208" text-anchor="middle" class="ax">10.5s</text><text x="984.0" y="208" text-anchor="middle" class="ax">14s</text><path d="M 58.0 94.4 L 124.2 111.6 L 190.3 111.0 L 256.5 123.6 L 322.6 138.2 L 388.7 164.8 L 454.9 156.1 L 521.1 158.8 L 587.2 148.1 L 653.3 157.4 L 719.4 156.8 L 785.6 153.5 L 851.8 148.8 L 917.9 162.8 L 984.0 117.6 " fill="none" stroke="#1565c0" stroke-width="1.5"/><path d="M 58.0 186.0 L 124.2 182.6 L 190.3 184.1 L 256.5 183.1 L 322.6 183.1 L 388.7 183.0 L 454.9 184.8 L 521.1 183.0 L 587.2 184.8 L 653.3 182.2 L 719.4 184.8 L 785.6 181.7 L 851.8 184.6 L 917.9 183.0 L 984.0 172.9 " fill="none" stroke="#ef6c00" stroke-width="1.5"/></svg></div>
+<div class="legend"><span class="lg"><i style="background:#1565c0"></i>CPU</span><span class="lg"><i style="background:#ef6c00"></i>磁碟忙碌</span></div>
+</section>
+<section class="sec"><h2>延遲尖峰事件</h2>
+<div class="empty">本次未偵測到延遲尖峰。</div>
+</section>
+<section class="sec"><h2>設定稽核</h2>
+<table class="tbl"><thead><tr><th>狀態</th><th>項目</th><th>目前</th><th>建議</th><th>說明</th></tr></thead><tbody><tr><td class="ok">✔ 通過</td><td>網卡連線速率</td><td>1 Gbps</td><td>1000 Mbps 以上</td><td class="note">有線連線已達 Gigabit 等級。</td></tr><tr><td class="ok">✔ 通過</td><td>全雙工模式</td><td>全雙工</td><td>全雙工</td><td class="note">全雙工正常；半雙工會造成碰撞與延遲暴增，通常代表線路/交換器有問題。</td></tr><tr><td class="ok">✔ 通過</td><td>網卡省電（允許關閉裝置）</td><td>讀不到</td><td>不允許關閉</td><td class="note">驅動程式沒有回報電源管理設定，可能不支援此選項，沒有需要處理的地方。</td></tr><tr><td class="ok">✔ 通過</td><td>中斷調節（Interrupt Moderation）</td><td>開啟</td><td>關閉可再降一點延遲（代價：CPU 中斷變多）</td><td class="note">目前開啟。對遊戲的影響通常小於 1ms，關掉只是錦上添花；代價是中斷變多、CPU 使用率輕微上升。CPU 已經吃緊時不要關。</td></tr><tr><td class="ok">✔ 通過</td><td>RSS（接收端調整）</td><td>不支援</td><td>開啟</td><td class="note">這張網卡沒有 RSS 選項（單核 Wi-Fi/USB 網卡常見），不需處理。</td></tr><tr><td class="bad">✘ 需調整</td><td>Nagle 演算法（TcpAckFrequency / TCPNoDelay）</td><td>未調整（使用預設）</td><td>保持預設</td><td class="note">影響極小，通常不用改。只有在 ping 很穩、但遊戲內操作仍有微小延遲感時才值得試；改完要重開機或重啟網卡。對 FPS、頻寬、丟包都沒有幫助，設定錯誤反而可能增加 CPU 負擔。</td></tr><tr><td class="ok">✔ 通過</td><td>Vanguard 服務（vgc）</td><td>未安裝</td><td>執行中（只在你有玩 Valorant / LoL 時需要）</td><td class="note">沒有安裝 Vanguard（vgc）。沒玩 Riot 的遊戲就不需要它；不必為此安裝任何東西。</td></tr><tr><td class="ok">✔ 通過</td><td>電源計劃</td><td>終極效能</td><td>高效能（High performance）或以上</td><td class="note">使用高效能計劃，CPU 不會為了省電而降頻。</td></tr><tr><td class="bad">✘ 需調整</td><td>Windows 遊戲模式</td><td>未設定（讀不到）</td><td>開啟</td><td class="note">HKCU:\Software\Microsoft\GameBar 沒有 AutoGameModeEnabled，通常代表從未開過遊戲模式或系統版本較舊。開一次遊戲或手動設定即可。</td></tr></tbody></table><p class="note">共 9 項；紅色表示與建議值不同。</p>
+</section>
+<section class="sec"><h2>Bufferbloat（延遲膨脹）</h2>
+<div class="grade">
+<div class="big" style="background:#ef6c00">C</div>
+<div class="kv">
+<span>閒置 <b>19.2 ms</b></span>
+<span>下載滿載 <b>50.7 ms</b>（+31.5）</span>
+<span>上傳滿載 <b>50.7 ms</b>（+31.5）</span>
+<span>延遲膨脹 <b>2.6×</b></span>
+<span>吞吐 <b>0.0 / 21.0 Mbps</b>（下載／上傳）</span>
+</div></div>
+<p class="advice"><b>建議</b>：中度膨脹。建議在路由器開啟 SQM / QoS，或把上傳限制在實測速率的 85%。</p>
+
+</section>
+<section class="sec"><h2>路由（Traceroute）</h2>
+<h3 class="sub">目標 8.8.8.8（8 跳）</h3>
+<table class="tbl"><thead><tr><th class="r">跳</th><th>IP</th><th class="r">平均</th><th class="r">最小</th><th class="r">最大</th><th class="r">丟包</th></tr></thead><tbody>
+<tr>
+<td class="r">1</td>
+<td class="mono">192.168.1.1</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">2</td>
+<td class="mono">10.99.99.228</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">3</td>
+<td class="mono">61.62.98.166</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">4</td>
+<td class="mono">219.85.80.121</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">5</td>
+<td class="mono">61.62.98.78</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">6</td>
+<td class="mono">142.250.233.159</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">7</td>
+<td class="mono">142.251.226.171</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr class="bad">
+<td class="r">8</td>
+<td class="mono">8.8.8.8</td>
+<td class="r">18</td>
+<td class="r">15</td>
+<td class="r">23</td>
+<td class="r">0.0%</td>
+</tr>
+</tbody></table>
+<p class="note">紅色列為「相對前一跳增加最多」的節點。</p>
+<h3 class="sub">目標 1.1.1.1（8 跳）</h3>
+<table class="tbl"><thead><tr><th class="r">跳</th><th>IP</th><th class="r">平均</th><th class="r">最小</th><th class="r">最大</th><th class="r">丟包</th></tr></thead><tbody>
+<tr>
+<td class="r">1</td>
+<td class="mono">192.168.1.1</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">2</td>
+<td class="mono">10.99.99.228</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">3</td>
+<td class="mono">61.62.98.166</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">4</td>
+<td class="mono">219.85.80.93</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">5</td>
+<td class="mono">61.64.126.213</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">6</td>
+<td class="mono">203.163.222.39</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr>
+<td class="r">7</td>
+<td class="mono">162.158.240.45</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0</td>
+<td class="r">0.0%</td>
+</tr>
+<tr class="bad">
+<td class="r">8</td>
+<td class="mono">1.1.1.1</td>
+<td class="r">18</td>
+<td class="r">17</td>
+<td class="r">19</td>
+<td class="r">0.0%</td>
+</tr>
+</tbody></table>
+<p class="note">紅色列為「相對前一跳增加最多」的節點。</p>
+
+</section>
+<footer class="foot">
+<p><b>附註 1</b>：ICMP（ping）在部分 ISP 或伺服器上會被降級／限速，因此量到的數字可能低估或高估真實延遲。</p>
+<p><b>附註 2</b>：本程式只量「本機到目標」的網路往返時間，不包含遊戲伺服器內部處理時間，也不包含顯示卡／CPU 造成的畫面延遲。</p>
+<p><b>其他註記</b></p><ul class="ev">
+<li>icmp_limit：ICMP 可能被 ISP 降級或封鎖，RTT 正常不代表遊戲封包正常。</li>
+<li>lan_scope：lan/gateway 目標只用來判斷區網內部（switch/線材/網卡）是否異常。</li>
+</ul>
+<p>報告產生時間：2026-12-12 22:27:32 ／ netdoc</p>
+</footer>
+</div></body></html>
