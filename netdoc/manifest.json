@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-1942",
-    "build":  202612131942,
-    "publishedAt":  "2026-12-13T11:45:27Z",
-    "notes":  "QoS helper 安裝腳本改為 Register-ScheduledTask：無執行時限（原 schtasks 預設 72 小時會被終止）、失敗自動重啟 3 次、開機若錯過會補跑；移除改用 Unregister-ScheduledTask",
+    "version":  "2026.12.13-1946",
+    "build":  202612131946,
+    "publishedAt":  "2026-12-13T11:49:46Z",
+    "notes":  "QoS 頁：「更新／修復 helper」按鈕改為永遠可見（不必等 helper 掛掉才能更新）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131942/netdoc-202612131942-data.zip",
-                 "size":  3640324,
-                 "sha256":  "e2e6d95c052fab445851821c913d2b9e39be92c64d1bef950f5474f2ca8c3457"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131946/netdoc-202612131946-data.zip",
+                 "size":  3640510,
+                 "sha256":  "82154a67d90e43068e06040fbaa4960bbd2a11b6a944430a3e453bb7ebff3d79"
              },
     "full":  {
-                 "url":  "netdoc-202612131942-full.zip",
-                 "size":  12799155,
-                 "sha256":  "a22eb243dd0bf344f0deea2611dbfcf56b094b8223f251dc08af9f937eb1af49"
+                 "url":  "netdoc-202612131946-full.zip",
+                 "size":  12799342,
+                 "sha256":  "bb5f3540cba53dd25575cc7a3c3510921803f2ee2ffe06948ac7dabcb34b16bd"
              }
 }
