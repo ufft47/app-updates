@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-1652",
-    "build":  202612131652,
-    "publishedAt":  "2026-12-13T08:56:11Z",
-    "notes":  "修正路由器登入三個真機 bug（驗證碼被暖身請求作廢、標頭被拒、keep-alive 連線被關）＋測試污染真實帳密",
+    "version":  "2026.12.13-1810",
+    "build":  202612131810,
+    "publishedAt":  "2026-12-13T10:14:32Z",
+    "notes":  "路由器頁：變更歷史（changes.jsonl）＋距上次掃描時間；修正登入流程",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131652/netdoc-202612131652-data.zip",
-                 "size":  3629518,
-                 "sha256":  "10b9b5227b989e515501deb520e8b2628177fe815ab72bd60e16c2841766272d"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131810/netdoc-202612131810-data.zip",
+                 "size":  3634847,
+                 "sha256":  "50542ebb8450a6b3f26f41f33b6ce192061e42a98efc72a4dc9cf458f7715158"
              },
     "full":  {
-                 "url":  "netdoc-202612131652-full.zip",
-                 "size":  12782076,
-                 "sha256":  "98142f9c22f80d7435de74004833c31a57319161760c53bb81021243f99e399e"
+                 "url":  "netdoc-202612131810-full.zip",
+                 "size":  12787403,
+                 "sha256":  "31639b9a3cbb0fc03fcd6ca016ec2edb4c7588418e5bddefbace6d7a577477ff"
              }
 }
