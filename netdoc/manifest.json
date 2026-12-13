@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-0721",
-    "build":  202612130721,
-    "publishedAt":  "2026-12-13T08:18:05Z",
+    "version":  "2026.12.13-1618",
+    "build":  202612131618,
+    "publishedAt":  "2026-12-13T08:21:57Z",
     "notes":  "新增裝置名單、本機入侵基線、路由器設定快照與安全規則、DPAPI 帳密保存、告警（App內＋Windows通知）、設定頁（資源成本標示）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130721/netdoc-202612130721-data.zip",
-                 "size":  3556173,
-                 "sha256":  "1e0bb37922c3efda2dd72914f10da9648749f5ae497ffb96fdc429a12b671eb4"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131618/netdoc-202612131618-data.zip",
+                 "size":  3556194,
+                 "sha256":  "d353ec82ecad9c7652748e708b0b9a5e4b44d777f81727e7901717665f195353"
              },
     "full":  {
-                 "url":  "netdoc-202612130721-full.zip",
-                 "size":  12708730,
-                 "sha256":  "d36c7c325c7e6c98770dedfc5c93ca4d1f060ce150a776aca09e2fa163870d8b"
+                 "url":  "netdoc-202612131618-full.zip",
+                 "size":  12708752,
+                 "sha256":  "d33bf10d03846a5329abdff4ff7c078ea7f70b832d420b86e897f982b0e4046e"
              }
 }
