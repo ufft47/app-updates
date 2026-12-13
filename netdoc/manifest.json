@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2143",
-    "build":  202612132143,
-    "publishedAt":  "2026-12-13T13:47:22Z",
-    "notes":  "建置前備份/還原 reports；舊報告清單加 GitHub 同步標記（綠=已同步、橘=未同步、可重新查詢）",
+    "version":  "2026.12.13-2154",
+    "build":  202612132154,
+    "publishedAt":  "2026-12-13T13:58:07Z",
+    "notes":  "更新：加回「透過本機更新」（manifest 可填本機/UNC/file:// 路徑，直接讀檔；本機 zip 複製後仍驗 size+sha256）；GitHub 線上仍為預設",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132143/netdoc-202612132143-data.zip",
-                 "size":  3676775,
-                 "sha256":  "f8781383e8b584e181259a0c9b198333a4c8bfd4d3e52993070234983b7f31df"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132154/netdoc-202612132154-data.zip",
+                 "size":  3678635,
+                 "sha256":  "e40beec4169b3e070a2bc6c6931d25f3a553355bae80b0d804a7a282d376894c"
              },
     "full":  {
-                 "url":  "netdoc-202612132143-full.zip",
-                 "size":  12836765,
-                 "sha256":  "eae628b2ef7d8c0da3ba3e52f0fe2ae764d6648fc50399786afec73bfdf24695"
+                 "url":  "netdoc-202612132154-full.zip",
+                 "size":  12838624,
+                 "sha256":  "3699534184bcd0934c1be9364faa40976fbe3e314defa23c95fc0b3e80f5d776"
              }
 }
