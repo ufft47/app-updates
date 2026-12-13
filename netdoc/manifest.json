@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0056",
-    "build":  202612140056,
-    "publishedAt":  "2026-12-13T17:01:01Z",
-    "notes":  "裝置名單強化：NetBIOS 電腦名/工作群組、UPnP 顯示名/廠牌/型號、網頁 title 指紋；UI 顯示身份摘要、CSV 增加欄位",
+    "version":  "2026.12.14-0108",
+    "build":  202612140108,
+    "publishedAt":  "2026-12-13T17:12:18Z",
+    "notes":  "裝置識別再強化：mDNS/Bonjour（型號、服務）與 SMB2 探測（版本/簽章/是否允許匿名）；CSV 增欄；修正 NBSTAT qd=0 解析與 NetBIOS 標頭長度",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140056/netdoc-202612140056-data.zip",
-                 "size":  3706865,
-                 "sha256":  "462da77bdcc4f74a5f0b92e1391353b92681eb7aa11545f3faef0951a511a1ff"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140108/netdoc-202612140108-data.zip",
+                 "size":  3723746,
+                 "sha256":  "76c5232356b26e3d1a203186ad26fb7ee0107813d987b0b1767f903a77116ca0"
              },
     "full":  {
-                 "url":  "netdoc-202612140056-full.zip",
-                 "size":  12866854,
-                 "sha256":  "033b0922023112cb606f129ecf9c4460ed55280deb224360befd26c9a7efa084"
+                 "url":  "netdoc-202612140108-full.zip",
+                 "size":  12883735,
+                 "sha256":  "41068626ee5ee626a148746354e0232b9a3c4a5b712aad418df3df3eefcd8d5d"
              }
 }
