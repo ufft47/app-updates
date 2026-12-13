@@ -1,20 +1,20 @@
 {
-    "schema":  1,
-    "app":  "netdoc",
-    "platform":  "windows-x64",
-    "version":  "2026.12.14-0232",
-    "build":  202612140232,
-    "publishedAt":  "2026-12-13T18:35:49Z",
-    "notes":  "路由器頁新增「連線的裝置」區塊：DHCP 租約（IP/名稱/MAC/租期）＋無線用戶（st_wlist：MAC/連線時間/名稱），並提示可用裝置頁「改名」補名字",
-    "scope":  "data",
-    "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140232/netdoc-202612140232-data.zip",
-                 "size":  3749475,
-                 "sha256":  "fa77293b9862900f44d202f928124ebec346d2f454d7435354f0e337f1dad650"
-             },
-    "full":  {
-                 "url":  "netdoc-202612140232-full.zip",
-                 "size":  12909465,
-                 "sha256":  "2f0747fba9b54b74aa2e1878890276fef46013e4127ae3fdfa955c9da7dc42ea"
-             }
+  "schema": 1,
+  "app": "netdoc",
+  "platform": "windows-x64",
+  "version": "2026.12.14-0236",
+  "build": 202612140236,
+  "publishedAt": "2026-12-13T18:39:40Z",
+  "notes": "修正 st_wlist 解析：連線時間是「天:時:分:秒」(00:00:05:23)，原本只吃 3 段導致主機名被污染成 \":23 OPPO-A5-Pro-5G\"；每頁抓取加時間戳避免快取；裝置區塊標示抓取時間",
+  "scope": "data",
+  "file": {
+    "url": "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140236/netdoc-202612140236-data.zip",
+    "size": 3749514,
+    "sha256": "84ad85db40a050a132dff29d174ceb23a00baae69e422d761cb8dfc48e0db1a3"
+  },
+  "full": {
+    "url": "netdoc-202612140236-full.zip",
+    "size": 12909503,
+    "sha256": "bd0e954fc1b198bc1619060867418622f660ad0c2c2cb107f56a357e86fb19cd"
+  }
 }
