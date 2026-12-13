@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2213",
-    "build":  202612132213,
-    "publishedAt":  "2026-12-13T14:17:02Z",
-    "notes":  "修正 OTA 致命 bug：套用腳本的 data 檢查用 -replace 正則（\\\\\\\\ 只匹配兩個反斜線）導致所有 data 更新包被拒；改用字串 Replace。已用 data-only 與混合包驗證",
+    "version":  "2026.12.13-2226",
+    "build":  202612132226,
+    "publishedAt":  "2026-12-13T14:29:59Z",
+    "notes":  "更新來源固定 GitHub：本機/UNC/http 來源一律忽略（allowLocalSource=false，程式保留可再開）；更新對話框改為唯讀顯示；重設來源按鈕",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132213/netdoc-202612132213-data.zip",
-                 "size":  3678594,
-                 "sha256":  "9d7b7fa5a0a47d9d9f16fb4381732959adc83a1f624514f308a8ea729034c750"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132226/netdoc-202612132226-data.zip",
+                 "size":  3677975,
+                 "sha256":  "db36a1e40ca12489430f1f4aed13d50ee77dbdfda6b3877ed4ed32bd3f9953b4"
              },
     "full":  {
-                 "url":  "netdoc-202612132213-full.zip",
-                 "size":  12838584,
-                 "sha256":  "a962744b6dd6db54820c746f596bc8612b53c760cfb5724c4ad6753add059693"
+                 "url":  "netdoc-202612132226-full.zip",
+                 "size":  12837963,
+                 "sha256":  "fea962c6e3d6ef0ff323e64e735355ca9ff408c4628dc2cce2b7f5dfe1b1218b"
              }
 }
