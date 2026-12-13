@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2248",
-    "build":  202612132248,
-    "publishedAt":  "2026-12-13T14:52:51Z",
-    "notes":  "舊報告：新增 GitHub Token 輸入（DPAPI 保存），沒有 gh CLI 的機器也能同步；錯誤訊息改為引導按鑰匙圖示",
+    "version":  "2026.12.13-2352",
+    "build":  202612132352,
+    "publishedAt":  "2026-12-13T15:56:26Z",
+    "notes":  "報告上傳：\u003e2MB 自動 gzip（實測 14.9x），遠端存 .gz 並自動解壓；上傳逾時 30s→180s；系統取樣每秒記錄網卡速率（可對時掉速）；移除分析機位址與上傳到分析機按鈕",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132248/netdoc-202612132248-data.zip",
-                 "size":  3679663,
-                 "sha256":  "058b55ed92432356842b519dd1e6a22f683331c40732cb147ea666579451f581"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132352/netdoc-202612132352-data.zip",
+                 "size":  3686440,
+                 "sha256":  "caae6534c950999622b2bc5df43ef869a73c8f7c80b9c53c9f43ca671fb4f858"
              },
     "full":  {
-                 "url":  "netdoc-202612132248-full.zip",
-                 "size":  12839652,
-                 "sha256":  "4753b7da40287cb2a2a8ba863418b3f32a7b3aba5302f373d156c12e187232f8"
+                 "url":  "netdoc-202612132352-full.zip",
+                 "size":  12846429,
+                 "sha256":  "ca54cbe58b7928f458f4f66db1cad0c6f96b15ccb1cad15495c49723e1e54e47"
              }
 }
