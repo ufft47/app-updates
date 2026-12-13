@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0131",
-    "build":  202612140131,
-    "publishedAt":  "2026-12-13T17:35:03Z",
-    "notes":  "裝置指紋：加入埠指紋（62078=iOS、5555=Android ADB、8009=Chromecast、631/554/1883/548/32400）；mDNS 增 apple-mobdev2/appletv-v2/touch-able/smb/afp；清單顯示開放埠與證據；CSV 增 portKind/openPorts/portEvidence",
+    "version":  "2026.12.14-0140",
+    "build":  202612140140,
+    "publishedAt":  "2026-12-13T17:43:51Z",
+    "notes":  "路由器無線用戶清單（Host Name）解析＋名稱快取；裝置頁自動補上「誰的手機」；新增 st_wlist 抓取；fixture 存入 wlan_list.html",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140131/netdoc-202612140131-data.zip",
-                 "size":  3733367,
-                 "sha256":  "b44e925a7e579f5cb0d1902bf403d52f7a372a9f60d137f5cf834bbde7c8bb20"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140140/netdoc-202612140140-data.zip",
+                 "size":  3734266,
+                 "sha256":  "501316c3122600358086eec63ba3ca251aa00d6a3908db0f3f72aa07567ce843"
              },
     "full":  {
-                 "url":  "netdoc-202612140131-full.zip",
-                 "size":  12893356,
-                 "sha256":  "b7331ac0d188835e9cb4ac7330e44a60f382edec5689da0e714c36794ac1ded6"
+                 "url":  "netdoc-202612140140-full.zip",
+                 "size":  12894255,
+                 "sha256":  "005748e4e72f67f631f146d30fdb5753e0f78b74a5dd05a0caf727c706599a6b"
              }
 }
