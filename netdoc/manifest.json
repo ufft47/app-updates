@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0246",
-    "build":  202612140246,
-    "publishedAt":  "2026-12-13T18:50:49Z",
-    "notes":  "測試重試修正",
+    "version":  "2026.12.14-0251",
+    "build":  202612140251,
+    "publishedAt":  "2026-12-13T18:54:27Z",
+    "notes":  "全 App 可用滑鼠拖選複製（SelectionArea）；路由器頁裝置清單存進快照（重開 App 仍看得到）、加「複製清單」按鈕、標題寫明 st_wlist.htm；發佈腳本修正 gh stderr 誤判例外",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140246/netdoc-202612140246-data.zip",
-                 "size":  3750707,
-                 "sha256":  "a765be2f0b032acb6a10a11b2458d693c9385d6119f5fe3f624c521579f60441"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140251/netdoc-202612140251-data.zip",
+                 "size":  3829731,
+                 "sha256":  "c5d8cc8828831d587d7ea9e376cad9dfd7816313bc7c09ead6b0570a7d0b714a"
              },
     "full":  {
-                 "url":  "netdoc-202612140246-full.zip",
-                 "size":  12910696,
-                 "sha256":  "0522e6d66d56396e34bf99b999974c43062c6b9d0b18fd65ccceb77e61fc688a"
+                 "url":  "netdoc-202612140251-full.zip",
+                 "size":  12989720,
+                 "sha256":  "628ff31368386fbfa1aaac96424bba46aaf05ab926acfd28cb33beef2beb474f"
              }
 }
