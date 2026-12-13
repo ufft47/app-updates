@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0215",
-    "build":  202612140215,
-    "publishedAt":  "2026-12-13T18:18:34Z",
-    "notes":  "路由器資料補齊：抓取清單加入 ad_snmp.htm（原本 SNMP community 規則永遠不觸發）、解析 CommunityLists；st_log 改解析 var dataLists 的 [時間,訊息]（原本日誌全空）；清單搬到 router_pages.dart 並加涵蓋測試；真實樣本 snmp.html/log.html；文件更正 g_hide_ssid 語意（0=隱藏）與無線現況",
+    "version":  "2026.12.14-0232",
+    "build":  202612140232,
+    "publishedAt":  "2026-12-13T18:35:49Z",
+    "notes":  "路由器頁新增「連線的裝置」區塊：DHCP 租約（IP/名稱/MAC/租期）＋無線用戶（st_wlist：MAC/連線時間/名稱），並提示可用裝置頁「改名」補名字",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140215/netdoc-202612140215-data.zip",
-                 "size":  3747240,
-                 "sha256":  "c4072bc4ac6f992352f3c7365ea8bae33dafdbc09d740a32bc8ef532a9282f4e"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140232/netdoc-202612140232-data.zip",
+                 "size":  3749475,
+                 "sha256":  "fa77293b9862900f44d202f928124ebec346d2f454d7435354f0e337f1dad650"
              },
     "full":  {
-                 "url":  "netdoc-202612140215-full.zip",
-                 "size":  12907229,
-                 "sha256":  "c5f834ea2a84a966496f892d15b88f3fa7184ff387c7839776c0188535687ea2"
+                 "url":  "netdoc-202612140232-full.zip",
+                 "size":  12909465,
+                 "sha256":  "2f0747fba9b54b74aa2e1878890276fef46013e4127ae3fdfa955c9da7dc42ea"
              }
 }
