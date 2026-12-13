@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2154",
-    "build":  202612132154,
-    "publishedAt":  "2026-12-13T13:58:07Z",
-    "notes":  "更新：加回「透過本機更新」（manifest 可填本機/UNC/file:// 路徑，直接讀檔；本機 zip 複製後仍驗 size+sha256）；GitHub 線上仍為預設",
+    "version":  "2026.12.13-2213",
+    "build":  202612132213,
+    "publishedAt":  "2026-12-13T14:17:02Z",
+    "notes":  "修正 OTA 致命 bug：套用腳本的 data 檢查用 -replace 正則（\\\\\\\\ 只匹配兩個反斜線）導致所有 data 更新包被拒；改用字串 Replace。已用 data-only 與混合包驗證",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132154/netdoc-202612132154-data.zip",
-                 "size":  3678635,
-                 "sha256":  "e40beec4169b3e070a2bc6c6931d25f3a553355bae80b0d804a7a282d376894c"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132213/netdoc-202612132213-data.zip",
+                 "size":  3678594,
+                 "sha256":  "9d7b7fa5a0a47d9d9f16fb4381732959adc83a1f624514f308a8ea729034c750"
              },
     "full":  {
-                 "url":  "netdoc-202612132154-full.zip",
-                 "size":  12838624,
-                 "sha256":  "3699534184bcd0934c1be9364faa40976fbe3e314defa23c95fc0b3e80f5d776"
+                 "url":  "netdoc-202612132213-full.zip",
+                 "size":  12838584,
+                 "sha256":  "a962744b6dd6db54820c746f596bc8612b53c760cfb5724c4ad6753add059693"
              }
 }
