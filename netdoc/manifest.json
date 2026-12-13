@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-1810",
-    "build":  202612131810,
-    "publishedAt":  "2026-12-13T10:14:32Z",
-    "notes":  "路由器頁：變更歷史（changes.jsonl）＋距上次掃描時間；修正登入流程",
+    "version":  "2026.12.13-1850",
+    "build":  202612131850,
+    "publishedAt":  "2026-12-13T10:53:42Z",
+    "notes":  "QoS helper 修正：移除 PolicyStore ActiveStore、錯誤回報、心跳；helper 端到端驗證通過（DSCP 46/10、18Mbps 限速、關閉後清除）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131810/netdoc-202612131810-data.zip",
-                 "size":  3634847,
-                 "sha256":  "50542ebb8450a6b3f26f41f33b6ce192061e42a98efc72a4dc9cf458f7715158"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131850/netdoc-202612131850-data.zip",
+                 "size":  3634719,
+                 "sha256":  "78d5f0094fc6a255034c46b53b602b47c1b4387893f1880d017ec5bdb21ee2a6"
              },
     "full":  {
-                 "url":  "netdoc-202612131810-full.zip",
-                 "size":  12787403,
-                 "sha256":  "31639b9a3cbb0fc03fcd6ca016ec2edb4c7588418e5bddefbace6d7a577477ff"
+                 "url":  "netdoc-202612131850-full.zip",
+                 "size":  12787277,
+                 "sha256":  "7a27459cf68e1d6f7fe29c5cc8f57d4e4412065a12171bd9067f71e52d074fae"
              }
 }
