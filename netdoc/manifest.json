@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-1850",
-    "build":  202612131850,
-    "publishedAt":  "2026-12-13T10:53:42Z",
-    "notes":  "QoS helper 修正：移除 PolicyStore ActiveStore、錯誤回報、心跳；helper 端到端驗證通過（DSCP 46/10、18Mbps 限速、關閉後清除）",
+    "version":  "2026.12.13-1922",
+    "build":  202612131922,
+    "publishedAt":  "2026-12-13T11:26:03Z",
+    "notes":  "QoS 頁修正：安裝命令改用 exe 旁的 scripts（並隨發行包附帶）、helper 存活改看 pid、心跳 stopwatch 移出迴圈、模式尊重主開關",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131850/netdoc-202612131850-data.zip",
-                 "size":  3634719,
-                 "sha256":  "78d5f0094fc6a255034c46b53b602b47c1b4387893f1880d017ec5bdb21ee2a6"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131922/netdoc-202612131922-data.zip",
+                 "size":  3636309,
+                 "sha256":  "ac0c4ffcc5990b1dfd841a4395a79191607af4ff4e4f2f6fbae867611e57260f"
              },
     "full":  {
-                 "url":  "netdoc-202612131850-full.zip",
-                 "size":  12787277,
-                 "sha256":  "7a27459cf68e1d6f7fe29c5cc8f57d4e4412065a12171bd9067f71e52d074fae"
+                 "url":  "netdoc-202612131922-full.zip",
+                 "size":  12794525,
+                 "sha256":  "f40234b2fa4c630a1de4c946c9d5ceea8ae4adcafd5059b9be2c6c2ea9722034"
              }
 }
