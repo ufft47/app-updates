@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0120",
-    "build":  202612140120,
-    "publishedAt":  "2026-12-13T17:23:52Z",
-    "notes":  "裝置平台判別：Android/Android TV/小米/iPhone/iPad/Mac/Windows/路由器/NAS/印表機/電視/物聯網；mDNS 增加 androidtvremote2、miio、localsend、kdeconnect；清單顯示平台膠囊與對應圖示；CSV 增 platform 欄",
+    "version":  "2026.12.14-0131",
+    "build":  202612140131,
+    "publishedAt":  "2026-12-13T17:35:03Z",
+    "notes":  "裝置指紋：加入埠指紋（62078=iOS、5555=Android ADB、8009=Chromecast、631/554/1883/548/32400）；mDNS 增 apple-mobdev2/appletv-v2/touch-able/smb/afp；清單顯示開放埠與證據；CSV 增 portKind/openPorts/portEvidence",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140120/netdoc-202612140120-data.zip",
-                 "size":  3730726,
-                 "sha256":  "51586dbd0e51a42c6eacd2f7aebebb92bf3946a179aac924ccfb226d057a2565"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140131/netdoc-202612140131-data.zip",
+                 "size":  3733367,
+                 "sha256":  "b44e925a7e579f5cb0d1902bf403d52f7a372a9f60d137f5cf834bbde7c8bb20"
              },
     "full":  {
-                 "url":  "netdoc-202612140120-full.zip",
-                 "size":  12890714,
-                 "sha256":  "916b28673410d100dd2baa35c456b38856e4aa6b221c6709da743d0ebfbc5c5e"
+                 "url":  "netdoc-202612140131-full.zip",
+                 "size":  12893356,
+                 "sha256":  "b7331ac0d188835e9cb4ac7330e44a60f382edec5689da0e714c36794ac1ded6"
              }
 }
