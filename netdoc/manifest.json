@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0140",
-    "build":  202612140140,
-    "publishedAt":  "2026-12-13T17:43:51Z",
-    "notes":  "路由器無線用戶清單（Host Name）解析＋名稱快取；裝置頁自動補上「誰的手機」；新增 st_wlist 抓取；fixture 存入 wlan_list.html",
+    "version":  "2026.12.14-0152",
+    "build":  202612140152,
+    "publishedAt":  "2026-12-13T17:56:04Z",
+    "notes":  "裝置識別：解析路由器 DHCP 租約表 dcLists（主機名，實測 OPPO-Reno5-Z／DESKTOP-MDP409Q／Win10-MX5000）＋靜態保留 staticLists；名稱快取支援 IP→名稱；新增裝置別名（使用者自取，device_alias.json）與「改名」按鈕；CSV 增 alias 欄；文件補無線 802.11n 2.4GHz 實測",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140140/netdoc-202612140140-data.zip",
-                 "size":  3734266,
-                 "sha256":  "501316c3122600358086eec63ba3ca251aa00d6a3908db0f3f72aa07567ce843"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140152/netdoc-202612140152-data.zip",
+                 "size":  3746130,
+                 "sha256":  "9be3b07884f1763be7dd8577e634064eea3f86e9000542725940ae18c6cfcd5e"
              },
     "full":  {
-                 "url":  "netdoc-202612140140-full.zip",
-                 "size":  12894255,
-                 "sha256":  "005748e4e72f67f631f146d30fdb5753e0f78b74a5dd05a0caf727c706599a6b"
+                 "url":  "netdoc-202612140152-full.zip",
+                 "size":  12906118,
+                 "sha256":  "0bb5b188a1bc306bf87a01bdc8acb4eaf123a1962b3a8a5add2ea66e1725814e"
              }
 }
