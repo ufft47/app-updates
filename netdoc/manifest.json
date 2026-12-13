@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0001",
-    "build":  202612140001,
-    "publishedAt":  "2026-12-13T16:05:21Z",
-    "notes":  "GitHub 報告同步：傳輸失敗自動重傳（3 次、2/5/10 秒退避，只重試 5xx/429/408）、下載支援 .part 續傳（HTTP Range 206）、批次重跑會跳過已上傳的檔案",
+    "version":  "2026.12.14-0009",
+    "build":  202612140009,
+    "publishedAt":  "2026-12-13T16:13:20Z",
+    "notes":  "重傳/續傳套用到 OTA 下載與路由器抓頁：更新包支援 .part + HTTP Range 續傳、503/429 自動重試（2/5 秒）；路由器連線中斷重試 3 次（300/800ms 退避）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140001/netdoc-202612140001-data.zip",
-                 "size":  3690975,
-                 "sha256":  "b3e8d9fb84c48153e36cd9ad2cfd904bfccd84317d2b2c2642996d66801b490b"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140009/netdoc-202612140009-data.zip",
+                 "size":  3693507,
+                 "sha256":  "50696d80278ea777f700a40782f1d5db1c74e83de74ee475aa2ed33a6b2bc3cc"
              },
     "full":  {
-                 "url":  "netdoc-202612140001-full.zip",
-                 "size":  12850965,
-                 "sha256":  "e01a016d68de7d595723df038e0222f9d18bda0d233e8520cbf79e6246ea5f75"
+                 "url":  "netdoc-202612140009-full.zip",
+                 "size":  12853496,
+                 "sha256":  "5c07130eff41b727e614781568a9a61e0a4f9c5c5a2ed2ce414b68719e254b33"
              }
 }
