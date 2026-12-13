@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-1618",
-    "build":  202612131618,
-    "publishedAt":  "2026-12-13T08:21:57Z",
-    "notes":  "新增裝置名單、本機入侵基線、路由器設定快照與安全規則、DPAPI 帳密保存、告警（App內＋Windows通知）、設定頁（資源成本標示）",
+    "version":  "2026.12.13-1628",
+    "build":  202612131628,
+    "publishedAt":  "2026-12-13T08:32:12Z",
+    "notes":  "新增 QoS（4級分類、程式+目的地規則、SYSTEM helper、延遲惡化才介入）與 QoS 頁；修正：路由器頁/設定頁整合",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131618/netdoc-202612131618-data.zip",
-                 "size":  3556194,
-                 "sha256":  "d353ec82ecad9c7652748e708b0b9a5e4b44d777f81727e7901717665f195353"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131628/netdoc-202612131628-data.zip",
+                 "size":  3629130,
+                 "sha256":  "f521f7ddc8417a2cb705160a0c901c254a06640f10f900b5609f87960d067b2e"
              },
     "full":  {
-                 "url":  "netdoc-202612131618-full.zip",
-                 "size":  12708752,
-                 "sha256":  "d33bf10d03846a5329abdff4ff7c078ea7f70b832d420b86e897f982b0e4046e"
+                 "url":  "netdoc-202612131628-full.zip",
+                 "size":  12781687,
+                 "sha256":  "e2eaaae19c07d20caf20038be45e764c27003190729ab4515e0296d9974d3ded"
              }
 }
