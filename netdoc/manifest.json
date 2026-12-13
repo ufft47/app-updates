@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2226",
-    "build":  202612132226,
-    "publishedAt":  "2026-12-13T14:29:59Z",
-    "notes":  "更新來源固定 GitHub：本機/UNC/http 來源一律忽略（allowLocalSource=false，程式保留可再開）；更新對話框改為唯讀顯示；重設來源按鈕",
+    "version":  "2026.12.13-2248",
+    "build":  202612132248,
+    "publishedAt":  "2026-12-13T14:52:51Z",
+    "notes":  "舊報告：新增 GitHub Token 輸入（DPAPI 保存），沒有 gh CLI 的機器也能同步；錯誤訊息改為引導按鑰匙圖示",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132226/netdoc-202612132226-data.zip",
-                 "size":  3677975,
-                 "sha256":  "db36a1e40ca12489430f1f4aed13d50ee77dbdfda6b3877ed4ed32bd3f9953b4"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132248/netdoc-202612132248-data.zip",
+                 "size":  3679663,
+                 "sha256":  "058b55ed92432356842b519dd1e6a22f683331c40732cb147ea666579451f581"
              },
     "full":  {
-                 "url":  "netdoc-202612132226-full.zip",
-                 "size":  12837963,
-                 "sha256":  "fea962c6e3d6ef0ff323e64e735355ca9ff408c4628dc2cce2b7f5dfe1b1218b"
+                 "url":  "netdoc-202612132248-full.zip",
+                 "size":  12839652,
+                 "sha256":  "4753b7da40287cb2a2a8ba863418b3f32a7b3aba5302f373d156c12e187232f8"
              }
 }
