@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2037",
-    "build":  202612132037,
-    "publishedAt":  "2026-12-13T12:40:54Z",
-    "notes":  "QoS：新增「執行中／最近執行過」程式清單，可一鍵加入規則（tasklist + UserAssist，同名合併、GUID 路徑轉可讀）",
+    "version":  "2026.12.13-2110",
+    "build":  202612132110,
+    "publishedAt":  "2026-12-13T13:13:35Z",
+    "notes":  "日誌輪替：alerts.jsonl 與 changes.jsonl 超過 5 MB 自動輪替（保留 2 份），讀取成本不再隨時間成長；清空紀錄會一併刪輪替檔",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132037/netdoc-202612132037-data.zip",
-                 "size":  3657414,
-                 "sha256":  "fa368b3df0b7c841c85fb5b138dd9bc690489702fbcefd6b75b5c9ea28f4b181"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132110/netdoc-202612132110-data.zip",
+                 "size":  3660363,
+                 "sha256":  "316252a071c5809a515954789ba6d19b85bdf869e1eb93715cfa74c66d90cd8a"
              },
     "full":  {
-                 "url":  "netdoc-202612132037-full.zip",
-                 "size":  12817405,
-                 "sha256":  "0a247105e40421676d83f81e127c33539cc2d39f3bbef3377807a6cdf9adb975"
+                 "url":  "netdoc-202612132110-full.zip",
+                 "size":  12820353,
+                 "sha256":  "a95ac139236651ad353513d02135477717244f6b79094faca75bd6dee2bf5a84"
              }
 }
