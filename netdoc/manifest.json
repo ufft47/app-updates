@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2110",
-    "build":  202612132110,
-    "publishedAt":  "2026-12-13T13:13:35Z",
-    "notes":  "日誌輪替：alerts.jsonl 與 changes.jsonl 超過 5 MB 自動輪替（保留 2 份），讀取成本不再隨時間成長；清空紀錄會一併刪輪替檔",
+    "version":  "2026.12.13-2128",
+    "build":  202612132128,
+    "publishedAt":  "2026-12-13T13:32:22Z",
+    "notes":  "報告加版號（HTML/JSON）；GitHub 報告上傳（ufft47/app-updates/reports，支援多機器：檔名帶主機名、每台各保留 10 份）；本機↔遠端雙向同步；舊上傳保留",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132110/netdoc-202612132110-data.zip",
-                 "size":  3660363,
-                 "sha256":  "316252a071c5809a515954789ba6d19b85bdf869e1eb93715cfa74c66d90cd8a"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132128/netdoc-202612132128-data.zip",
+                 "size":  3676539,
+                 "sha256":  "49b7293cb4e63921eee4647bc7affd272f17a41d4ef27c3ef889eba1a2b8e15b"
              },
     "full":  {
-                 "url":  "netdoc-202612132110-full.zip",
-                 "size":  12820353,
-                 "sha256":  "a95ac139236651ad353513d02135477717244f6b79094faca75bd6dee2bf5a84"
+                 "url":  "netdoc-202612132128-full.zip",
+                 "size":  12836529,
+                 "sha256":  "65f5852fbe0f95444dee8dbdee4b9135bb1b201acbb90f305a317c88701dc076"
              }
 }
