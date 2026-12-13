@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0152",
-    "build":  202612140152,
-    "publishedAt":  "2026-12-13T17:56:04Z",
-    "notes":  "裝置識別：解析路由器 DHCP 租約表 dcLists（主機名，實測 OPPO-Reno5-Z／DESKTOP-MDP409Q／Win10-MX5000）＋靜態保留 staticLists；名稱快取支援 IP→名稱；新增裝置別名（使用者自取，device_alias.json）與「改名」按鈕；CSV 增 alias 欄；文件補無線 802.11n 2.4GHz 實測",
+    "version":  "2026.12.14-0215",
+    "build":  202612140215,
+    "publishedAt":  "2026-12-13T18:18:34Z",
+    "notes":  "路由器資料補齊：抓取清單加入 ad_snmp.htm（原本 SNMP community 規則永遠不觸發）、解析 CommunityLists；st_log 改解析 var dataLists 的 [時間,訊息]（原本日誌全空）；清單搬到 router_pages.dart 並加涵蓋測試；真實樣本 snmp.html/log.html；文件更正 g_hide_ssid 語意（0=隱藏）與無線現況",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140152/netdoc-202612140152-data.zip",
-                 "size":  3746130,
-                 "sha256":  "9be3b07884f1763be7dd8577e634064eea3f86e9000542725940ae18c6cfcd5e"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140215/netdoc-202612140215-data.zip",
+                 "size":  3747240,
+                 "sha256":  "c4072bc4ac6f992352f3c7365ea8bae33dafdbc09d740a32bc8ef532a9282f4e"
              },
     "full":  {
-                 "url":  "netdoc-202612140152-full.zip",
-                 "size":  12906118,
-                 "sha256":  "0bb5b188a1bc306bf87a01bdc8acb4eaf123a1962b3a8a5add2ea66e1725814e"
+                 "url":  "netdoc-202612140215-full.zip",
+                 "size":  12907229,
+                 "sha256":  "c5f834ea2a84a966496f892d15b88f3fa7184ff387c7839776c0188535687ea2"
              }
 }
