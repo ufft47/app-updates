@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-1933",
-    "build":  202612131933,
-    "publishedAt":  "2026-12-13T11:36:58Z",
-    "notes":  "QoS：未安裝 helper 時可直接在 App 內按「自動安裝／修復」跳 UAC 執行（不再需要複製命令）；安裝腳本改為先 end 再 run；附帶 scripts 到發行目錄",
+    "version":  "2026.12.13-1942",
+    "build":  202612131942,
+    "publishedAt":  "2026-12-13T11:45:27Z",
+    "notes":  "QoS helper 安裝腳本改為 Register-ScheduledTask：無執行時限（原 schtasks 預設 72 小時會被終止）、失敗自動重啟 3 次、開機若錯過會補跑；移除改用 Unregister-ScheduledTask",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131933/netdoc-202612131933-data.zip",
-                 "size":  3640354,
-                 "sha256":  "1cd472709bac5e056cdeff2d4921e8bf0b4f2d3e0d5fb177f928d50898225ef9"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612131942/netdoc-202612131942-data.zip",
+                 "size":  3640324,
+                 "sha256":  "e2e6d95c052fab445851821c913d2b9e39be92c64d1bef950f5474f2ca8c3457"
              },
     "full":  {
-                 "url":  "netdoc-202612131933-full.zip",
-                 "size":  12798739,
-                 "sha256":  "465e56018d6d6febd0f51e54f34079dfe1c1b1b8556c7e6580f237cf91d05519"
+                 "url":  "netdoc-202612131942-full.zip",
+                 "size":  12799155,
+                 "sha256":  "a22eb243dd0bf344f0deea2611dbfcf56b094b8223f251dc08af9f937eb1af49"
              }
 }
