@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0009",
-    "build":  202612140009,
-    "publishedAt":  "2026-12-13T16:13:20Z",
-    "notes":  "重傳/續傳套用到 OTA 下載與路由器抓頁：更新包支援 .part + HTTP Range 續傳、503/429 自動重試（2/5 秒）；路由器連線中斷重試 3 次（300/800ms 退避）",
+    "version":  "2026.12.14-0056",
+    "build":  202612140056,
+    "publishedAt":  "2026-12-13T17:01:01Z",
+    "notes":  "裝置名單強化：NetBIOS 電腦名/工作群組、UPnP 顯示名/廠牌/型號、網頁 title 指紋；UI 顯示身份摘要、CSV 增加欄位",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140009/netdoc-202612140009-data.zip",
-                 "size":  3693507,
-                 "sha256":  "50696d80278ea777f700a40782f1d5db1c74e83de74ee475aa2ed33a6b2bc3cc"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140056/netdoc-202612140056-data.zip",
+                 "size":  3706865,
+                 "sha256":  "462da77bdcc4f74a5f0b92e1391353b92681eb7aa11545f3faef0951a511a1ff"
              },
     "full":  {
-                 "url":  "netdoc-202612140009-full.zip",
-                 "size":  12853496,
-                 "sha256":  "5c07130eff41b727e614781568a9a61e0a4f9c5c5a2ed2ce414b68719e254b33"
+                 "url":  "netdoc-202612140056-full.zip",
+                 "size":  12866854,
+                 "sha256":  "033b0922023112cb606f129ecf9c4460ed55280deb224360befd26c9a7efa084"
              }
 }
