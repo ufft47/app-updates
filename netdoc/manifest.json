@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.13-2008",
-    "build":  202612132008,
-    "publishedAt":  "2026-12-13T12:12:12Z",
-    "notes":  "QoS helper v2：系統匣圖示（登入使用者+最高權限，取代 SYSTEM）、App 可啟動/結束/設定開機自動啟動、控制檔協定、單一實例 mutex、暫停/結束不變孤兒",
+    "version":  "2026.12.13-2037",
+    "build":  202612132037,
+    "publishedAt":  "2026-12-13T12:40:54Z",
+    "notes":  "QoS：新增「執行中／最近執行過」程式清單，可一鍵加入規則（tasklist + UserAssist，同名合併、GUID 路徑轉可讀）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132008/netdoc-202612132008-data.zip",
-                 "size":  3647371,
-                 "sha256":  "73f53375ea73c2412b86105ab13d09f9e9e0fdfde62d5c06e1446cd0b005fd45"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612132037/netdoc-202612132037-data.zip",
+                 "size":  3657414,
+                 "sha256":  "fa368b3df0b7c841c85fb5b138dd9bc690489702fbcefd6b75b5c9ea28f4b181"
              },
     "full":  {
-                 "url":  "netdoc-202612132008-full.zip",
-                 "size":  12807359,
-                 "sha256":  "aee315a04f3fb9a1fa398f8665225041990f14447fb3c7b1503fc3ee1d600746"
+                 "url":  "netdoc-202612132037-full.zip",
+                 "size":  12817405,
+                 "sha256":  "0a247105e40421676d83f81e127c33539cc2d39f3bbef3377807a6cdf9adb975"
              }
 }
