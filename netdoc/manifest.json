@@ -4,17 +4,17 @@
     "platform":  "windows-x64",
     "version":  "2026.12.13-0721",
     "build":  202612130721,
-    "publishedAt":  "2026-12-12T23:25:08Z",
-    "notes":  "修正 PowerShell 呼叫無逾時（曾導致啟動卡死）",
+    "publishedAt":  "2026-12-13T08:18:05Z",
+    "notes":  "新增裝置名單、本機入侵基線、路由器設定快照與安全規則、DPAPI 帳密保存、告警（App內＋Windows通知）、設定頁（資源成本標示）",
     "scope":  "data",
     "file":  {
                  "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612130721/netdoc-202612130721-data.zip",
-                 "size":  3390069,
-                 "sha256":  "06b6e36240196fbdf9cc1a010bd659b4420d0a6bc319aba306924e3677e3a596"
+                 "size":  3556173,
+                 "sha256":  "1e0bb37922c3efda2dd72914f10da9648749f5ae497ffb96fdc429a12b671eb4"
              },
     "full":  {
                  "url":  "netdoc-202612130721-full.zip",
-                 "size":  12542627,
-                 "sha256":  "4e4af3f250e7a4a1905ab9e851bfcc9c276e37448811d408672186ab33770737"
+                 "size":  12708730,
+                 "sha256":  "d36c7c325c7e6c98770dedfc5c93ca4d1f060ce150a776aca09e2fa163870d8b"
              }
 }
