@@ -1,0 +1,1670 @@
+{
+  "schema": 1,
+  "app": "netdoc",
+  "startedAtMs": 1797085611458,
+  "endedAtMs": 1797085628790,
+  "durationSec": 17,
+  "config": {
+    "targets": [
+      {
+        "id": "8.8.8.8",
+        "label": "Google DNS",
+        "host": "8.8.8.8",
+        "ip": "8.8.8.8",
+        "group": "public"
+      },
+      {
+        "id": "1.1.1.1",
+        "label": "Cloudflare",
+        "host": "1.1.1.1",
+        "ip": "1.1.1.1",
+        "group": "public"
+      }
+    ],
+    "intervalMs": 250,
+    "timeoutMs": 1200,
+    "sampleSystem": true,
+    "systemIntervalMs": 1000,
+    "spikeThresholdMs": 80,
+    "spikeRatio": 2.5
+  },
+  "samples": {
+    "8.8.8.8": [
+      {
+        "targetId": "8.8.8.8",
+        "seq": 0,
+        "tMs": 1797085611484,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 1,
+        "tMs": 1797085611740,
+        "rttMs": 27.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 2,
+        "tMs": 1797085611987,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 3,
+        "tMs": 1797085612241,
+        "rttMs": 25.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 4,
+        "tMs": 1797085612491,
+        "rttMs": 24.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 5,
+        "tMs": 1797085612738,
+        "rttMs": 20.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 6,
+        "tMs": 1797085612990,
+        "rttMs": 19.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 7,
+        "tMs": 1797085613238,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 8,
+        "tMs": 1797085613490,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 9,
+        "tMs": 1797085613748,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 10,
+        "tMs": 1797085614000,
+        "rttMs": 23.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 11,
+        "tMs": 1797085614249,
+        "rttMs": 21.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 12,
+        "tMs": 1797085614495,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 13,
+        "tMs": 1797085614748,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 14,
+        "tMs": 1797085615019,
+        "rttMs": 35.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 15,
+        "tMs": 1797085615248,
+        "rttMs": 14.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 16,
+        "tMs": 1797085615502,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 17,
+        "tMs": 1797085615752,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 18,
+        "tMs": 1797085616003,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 19,
+        "tMs": 1797085616257,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 20,
+        "tMs": 1797085616509,
+        "rttMs": 18.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 21,
+        "tMs": 1797085616759,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 22,
+        "tMs": 1797085617028,
+        "rttMs": 34.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 23,
+        "tMs": 1797085617265,
+        "rttMs": 20.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 24,
+        "tMs": 1797085617521,
+        "rttMs": 24.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 25,
+        "tMs": 1797085617762,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 26,
+        "tMs": 1797085618014,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 27,
+        "tMs": 1797085618267,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 28,
+        "tMs": 1797085618518,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 29,
+        "tMs": 1797085618770,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 30,
+        "tMs": 1797085619021,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 31,
+        "tMs": 1797085619275,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 32,
+        "tMs": 1797085619534,
+        "rttMs": 26.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 33,
+        "tMs": 1797085619798,
+        "rttMs": 39.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 34,
+        "tMs": 1797085620028,
+        "rttMs": 18.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 35,
+        "tMs": 1797085620280,
+        "rttMs": 19.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 36,
+        "tMs": 1797085620529,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 37,
+        "tMs": 1797085620788,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 38,
+        "tMs": 1797085621055,
+        "rttMs": 39.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 39,
+        "tMs": 1797085621313,
+        "rttMs": 45.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 40,
+        "tMs": 1797085621562,
+        "rttMs": 44.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 41,
+        "tMs": 1797085621809,
+        "rttMs": 38.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 42,
+        "tMs": 1797085622055,
+        "rttMs": 32.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 43,
+        "tMs": 1797085622301,
+        "rttMs": 26.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 44,
+        "tMs": 1797085622543,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 45,
+        "tMs": 1797085622792,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 46,
+        "tMs": 1797085623046,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 47,
+        "tMs": 1797085623302,
+        "rttMs": 21.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 48,
+        "tMs": 1797085623582,
+        "rttMs": 49.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 49,
+        "tMs": 1797085623828,
+        "rttMs": 43.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 50,
+        "tMs": 1797085624061,
+        "rttMs": 24.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 51,
+        "tMs": 1797085624304,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 52,
+        "tMs": 1797085624555,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 53,
+        "tMs": 1797085624820,
+        "rttMs": 28.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 54,
+        "tMs": 1797085625058,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 55,
+        "tMs": 1797085625321,
+        "rttMs": 27.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 56,
+        "tMs": 1797085625575,
+        "rttMs": 29.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 57,
+        "tMs": 1797085625829,
+        "rttMs": 32.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 58,
+        "tMs": 1797085626067,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 59,
+        "tMs": 1797085626324,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 118
+      },
+      {
+        "targetId": "8.8.8.8",
+        "seq": 60,
+        "tMs": 1797085626569,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 118
+      }
+    ],
+    "1.1.1.1": [
+      {
+        "targetId": "1.1.1.1",
+        "seq": 0,
+        "tMs": 1797085611477,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 1,
+        "tMs": 1797085611735,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 2,
+        "tMs": 1797085611988,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 3,
+        "tMs": 1797085612241,
+        "rttMs": 26.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 4,
+        "tMs": 1797085612491,
+        "rttMs": 25.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 5,
+        "tMs": 1797085612737,
+        "rttMs": 20.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 6,
+        "tMs": 1797085612990,
+        "rttMs": 21.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 7,
+        "tMs": 1797085613237,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 8,
+        "tMs": 1797085613490,
+        "rttMs": 19.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 9,
+        "tMs": 1797085613748,
+        "rttMs": 24.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 10,
+        "tMs": 1797085613999,
+        "rttMs": 25.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 11,
+        "tMs": 1797085614246,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 12,
+        "tMs": 1797085614493,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 13,
+        "tMs": 1797085614747,
+        "rttMs": 18.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 14,
+        "tMs": 1797085615018,
+        "rttMs": 39.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 15,
+        "tMs": 1797085615248,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 16,
+        "tMs": 1797085615501,
+        "rttMs": 18.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 17,
+        "tMs": 1797085615751,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 18,
+        "tMs": 1797085616002,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 19,
+        "tMs": 1797085616253,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 20,
+        "tMs": 1797085616505,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 21,
+        "tMs": 1797085616756,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 22,
+        "tMs": 1797085617026,
+        "rttMs": 36.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 23,
+        "tMs": 1797085617263,
+        "rttMs": 20.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 24,
+        "tMs": 1797085617519,
+        "rttMs": 24.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 25,
+        "tMs": 1797085617761,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 26,
+        "tMs": 1797085618013,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 27,
+        "tMs": 1797085618265,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 28,
+        "tMs": 1797085618518,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 29,
+        "tMs": 1797085618770,
+        "rttMs": 18.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 30,
+        "tMs": 1797085619021,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 31,
+        "tMs": 1797085619272,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 32,
+        "tMs": 1797085619534,
+        "rttMs": 27.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 33,
+        "tMs": 1797085619798,
+        "rttMs": 40.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 34,
+        "tMs": 1797085620030,
+        "rttMs": 20.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 35,
+        "tMs": 1797085620280,
+        "rttMs": 18.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 36,
+        "tMs": 1797085620528,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 37,
+        "tMs": 1797085620788,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 38,
+        "tMs": 1797085621054,
+        "rttMs": 39.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 39,
+        "tMs": 1797085621313,
+        "rttMs": 46.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 40,
+        "tMs": 1797085621562,
+        "rttMs": 43.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 41,
+        "tMs": 1797085621810,
+        "rttMs": 39.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 42,
+        "tMs": 1797085622056,
+        "rttMs": 34.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 43,
+        "tMs": 1797085622300,
+        "rttMs": 27.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 44,
+        "tMs": 1797085622543,
+        "rttMs": 18.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 45,
+        "tMs": 1797085622791,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 46,
+        "tMs": 1797085623043,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 47,
+        "tMs": 1797085623299,
+        "rttMs": 21.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 48,
+        "tMs": 1797085623578,
+        "rttMs": 48.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 49,
+        "tMs": 1797085623826,
+        "rttMs": 44.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 50,
+        "tMs": 1797085624058,
+        "rttMs": 26.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 51,
+        "tMs": 1797085624300,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 52,
+        "tMs": 1797085624551,
+        "rttMs": 15.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 53,
+        "tMs": 1797085624817,
+        "rttMs": 30.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 54,
+        "tMs": 1797085625056,
+        "rttMs": 16.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 55,
+        "tMs": 1797085625319,
+        "rttMs": 29.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 56,
+        "tMs": 1797085625570,
+        "rttMs": 29.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 57,
+        "tMs": 1797085625823,
+        "rttMs": 31.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 58,
+        "tMs": 1797085626061,
+        "rttMs": 17.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 59,
+        "tMs": 1797085626316,
+        "rttMs": 22.0,
+        "ok": true,
+        "ttl": 57
+      },
+      {
+        "targetId": "1.1.1.1",
+        "seq": 60,
+        "tMs": 1797085626564,
+        "rttMs": 19.0,
+        "ok": true,
+        "ttl": 57
+      }
+    ]
+  },
+  "systemSamples": [
+    {
+      "tMs": 1797085612462,
+      "cpuPct": 53.90625,
+      "memUsedMB": 18483.17578125,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 0.0,
+      "netInMbps": 0.004731268731268732,
+      "netOutMbps": 0.008431568431568432
+    },
+    {
+      "tMs": 1797085613463,
+      "cpuPct": 43.75,
+      "memUsedMB": 18470.39453125,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 2.027585273816353,
+      "netInMbps": 0.005258741258741259,
+      "netOutMbps": 0.005506493506493507
+    },
+    {
+      "tMs": 1797085614462,
+      "cpuPct": 44.140625,
+      "memUsedMB": 18485.18359375,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 1.1360047658284504,
+      "netInMbps": 0.005853853853853854,
+      "netOutMbps": 0.0065025025025025026
+    },
+    {
+      "tMs": 1797085615463,
+      "cpuPct": 36.71875,
+      "memUsedMB": 18380.18359375,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 1.7311218139770386,
+      "netInMbps": 0.007376623376623377,
+      "netOutMbps": 0.005858141858141859
+    },
+    {
+      "tMs": 1797085616462,
+      "cpuPct": 28.125,
+      "memUsedMB": 18375.38671875,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 1.728394527136188,
+      "netInMbps": 0.006926926926926927,
+      "netOutMbps": 0.0062302302302302305
+    },
+    {
+      "tMs": 1797085617462,
+      "cpuPct": 12.5,
+      "memUsedMB": 18369.01953125,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 1.7546895345052085,
+      "netInMbps": 0.004736,
+      "netOutMbps": 0.004736
+    },
+    {
+      "tMs": 1797085618463,
+      "cpuPct": 17.578125,
+      "memUsedMB": 18349.75,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 0.7328321804334994,
+      "netInMbps": 0.006433566433566434,
+      "netOutMbps": 0.006217782217782219
+    },
+    {
+      "tMs": 1797085619463,
+      "cpuPct": 16.015625,
+      "memUsedMB": 18354.875,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 1.7496948445841674,
+      "netInMbps": 0.006848,
+      "netOutMbps": 0.004736
+    },
+    {
+      "tMs": 1797085620463,
+      "cpuPct": 22.265625,
+      "memUsedMB": 18360.05078125,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 0.7324393590291342,
+      "netInMbps": 0.009664,
+      "netOutMbps": 0.0314
+    },
+    {
+      "tMs": 1797085621462,
+      "cpuPct": 16.796875,
+      "memUsedMB": 18353.50390625,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 2.2474886538149477,
+      "netInMbps": 0.004740740740740741,
+      "netOutMbps": 0.004740740740740741
+    },
+    {
+      "tMs": 1797085622462,
+      "cpuPct": 17.1875,
+      "memUsedMB": 18354.9140625,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 0.7088083526987343,
+      "netInMbps": 0.004736,
+      "netOutMbps": 0.004736
+    },
+    {
+      "tMs": 1797085623463,
+      "cpuPct": 19.140625,
+      "memUsedMB": 18360.9375,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 2.5093010017326427,
+      "netInMbps": 0.007368631368631369,
+      "netOutMbps": 0.005170829170829171
+    },
+    {
+      "tMs": 1797085624463,
+      "cpuPct": 21.875,
+      "memUsedMB": 18360.1328125,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 0.8444766998291016,
+      "netInMbps": 0.005216,
+      "netOutMbps": 0.005072
+    },
+    {
+      "tMs": 1797085625462,
+      "cpuPct": 13.671875,
+      "memUsedMB": 18357.234375,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 1.7814983078985565,
+      "netInMbps": 0.005221221221221222,
+      "netOutMbps": 0.005437437437437438
+    },
+    {
+      "tMs": 1797085626462,
+      "cpuPct": 40.234375,
+      "memUsedMB": 18461.8828125,
+      "memTotalMB": 32646.8125,
+      "diskBusyPct": 7.723375841661979,
+      "netInMbps": 0.06396,
+      "netOutMbps": 0.2308
+    }
+  ],
+  "topProcesses": [
+    {
+      "name": "chrome",
+      "pid": 1468,
+      "cpuPct": 4.692192192192192,
+      "memMB": 298.41796875,
+      "diskMBps": 17.554857828714944
+    },
+    {
+      "name": "brave",
+      "pid": 37396,
+      "cpuPct": 3.519144144144144,
+      "memMB": 659.13671875,
+      "diskMBps": 2.8184464982560686
+    },
+    {
+      "name": "OpenCode",
+      "pid": 50240,
+      "cpuPct": 2.7371121121121122,
+      "memMB": 114.50390625,
+      "diskMBps": 1.1653040980433558
+    },
+    {
+      "name": "OpenCode",
+      "pid": 30152,
+      "cpuPct": 1.5640640640640642,
+      "memMB": 621.91796875,
+      "diskMBps": 1.1653040980433558
+    },
+    {
+      "name": "brave",
+      "pid": 62640,
+      "cpuPct": 1.95508008008008,
+      "memMB": 356.27734375,
+      "diskMBps": 0.09807475932964214
+    },
+    {
+      "name": "brave",
+      "pid": 48404,
+      "cpuPct": 1.95508008008008,
+      "memMB": 316.0390625,
+      "diskMBps": 0.004062900791416416
+    },
+    {
+      "name": "brave",
+      "pid": 57788,
+      "cpuPct": 1.5640640640640642,
+      "memMB": 351.41015625,
+      "diskMBps": 0.02009303004176051
+    },
+    {
+      "name": "Taskmgr",
+      "pid": 23672,
+      "cpuPct": 1.173048048048048,
+      "memMB": 41.03515625,
+      "diskMBps": 0.0
+    }
+  ],
+  "spikes": [],
+  "traceroutes": [
+    {
+      "targetIp": "8.8.8.8",
+      "tMs": 1797085633959,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "192.168.1.1",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 2,
+          "ip": "10.99.99.228",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 3,
+          "ip": "61.62.98.166",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 4,
+          "ip": "219.85.80.121",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 5,
+          "ip": "61.62.98.78",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 6,
+          "ip": "142.250.233.159",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 7,
+          "ip": "142.251.226.171",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 8,
+          "ip": "8.8.8.8",
+          "isTarget": true,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 15.0,
+            "min": 15.0,
+            "avg": 18.0,
+            "max": 23.0,
+            "p50": 16.0,
+            "p95": 23.0,
+            "p99": 23.0,
+            "jitter": 4.0,
+            "maxConsecutiveLoss": 0
+          }
+        }
+      ]
+    },
+    {
+      "targetIp": "1.1.1.1",
+      "tMs": 1797085634323,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "192.168.1.1",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 2,
+          "ip": "10.99.99.228",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 3,
+          "ip": "61.62.98.166",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 4,
+          "ip": "219.85.80.93",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 5,
+          "ip": "61.64.126.213",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 6,
+          "ip": "203.163.222.39",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 7,
+          "ip": "162.158.240.45",
+          "isTarget": false,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 0.0,
+            "min": 0.0,
+            "avg": 0.0,
+            "max": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "jitter": 0.0,
+            "maxConsecutiveLoss": 0
+          }
+        },
+        {
+          "ttl": 8,
+          "ip": "1.1.1.1",
+          "isTarget": true,
+          "stats": {
+            "total": 3,
+            "lost": 0,
+            "lossPct": 0.0,
+            "last": 17.0,
+            "min": 17.0,
+            "avg": 18.333333333333332,
+            "max": 19.0,
+            "p50": 19.0,
+            "p95": 19.0,
+            "p99": 19.0,
+            "jitter": 1.0,
+            "maxConsecutiveLoss": 0
+          }
+        }
+      ]
+    }
+  ],
+  "bufferbloat": {
+    "tMs": 1797085652391,
+    "targetIp": "8.8.8.8",
+    "idleMs": 19.166666666666668,
+    "downLoadedMs": 50.67272727272727,
+    "upLoadedMs": 50.67272727272727,
+    "downIncreaseMs": 31.506060606060604,
+    "upIncreaseMs": 31.506060606060604,
+    "downMbps": 8e-7,
+    "upMbps": 20.97152,
+    "grade": "C"
+  },
+  "logEvents": [],
+  "audits": [
+    {
+      "id": "link_speed",
+      "name": "網卡連線速率",
+      "current": "1 Gbps",
+      "recommended": "1000 Mbps 以上",
+      "ok": true,
+      "detail": "有線連線已達 Gigabit 等級。",
+      "fixCommand": null
+    },
+    {
+      "id": "full_duplex",
+      "name": "全雙工模式",
+      "current": "全雙工",
+      "recommended": "全雙工",
+      "ok": true,
+      "detail": "全雙工正常；半雙工會造成碰撞與延遲暴增，通常代表線路/交換器有問題。",
+      "fixCommand": null
+    },
+    {
+      "id": "nic_power_save",
+      "name": "網卡省電（允許關閉裝置）",
+      "current": "讀不到",
+      "recommended": "不允許關閉",
+      "ok": true,
+      "detail": "驅動程式沒有回報電源管理設定，可能不支援此選項，沒有需要處理的地方。",
+      "fixCommand": null
+    },
+    {
+      "id": "interrupt_moderation",
+      "name": "中斷調節（Interrupt Moderation）",
+      "current": "開啟",
+      "recommended": "關閉可再降一點延遲（代價：CPU 中斷變多）",
+      "ok": true,
+      "detail": "目前開啟。對遊戲的影響通常小於 1ms，關掉只是錦上添花；代價是中斷變多、CPU 使用率輕微上升。CPU 已經吃緊時不要關。",
+      "fixCommand": "Set-NetAdapterAdvancedProperty -Name '乙太網路' -RegistryKeyword '*InterruptModeration' -RegistryValue 0"
+    },
+    {
+      "id": "rss",
+      "name": "RSS（接收端調整）",
+      "current": "不支援",
+      "recommended": "開啟",
+      "ok": true,
+      "detail": "這張網卡沒有 RSS 選項（單核 Wi-Fi/USB 網卡常見），不需處理。",
+      "fixCommand": null
+    },
+    {
+      "id": "nagle",
+      "name": "Nagle 演算法（TcpAckFrequency / TCPNoDelay）",
+      "current": "未調整（使用預設）",
+      "recommended": "保持預設",
+      "ok": false,
+      "detail": "影響極小，通常不用改。只有在 ping 很穩、但遊戲內操作仍有微小延遲感時才值得試；改完要重開機或重啟網卡。對 FPS、頻寬、丟包都沒有幫助，設定錯誤反而可能增加 CPU 負擔。",
+      "fixCommand": "Get-ChildItem 'HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters\\Interfaces' | ForEach-Object { Set-ItemProperty -Path $_.PSPath -Name 'TcpAckFrequency' -Value 1 -Type DWord -Force; Set-ItemProperty -Path $_.PSPath -Name 'TCPNoDelay' -Value 1 -Type DWord -Force }"
+    },
+    {
+      "id": "vgc_service",
+      "name": "Vanguard 服務（vgc）",
+      "current": "未安裝",
+      "recommended": "執行中（只在你有玩 Valorant / LoL 時需要）",
+      "ok": true,
+      "detail": "沒有安裝 Vanguard（vgc）。沒玩 Riot 的遊戲就不需要它；不必為此安裝任何東西。",
+      "fixCommand": null
+    },
+    {
+      "id": "power_plan",
+      "name": "電源計劃",
+      "current": "終極效能",
+      "recommended": "高效能（High performance）或以上",
+      "ok": true,
+      "detail": "使用高效能計劃，CPU 不會為了省電而降頻。",
+      "fixCommand": null
+    },
+    {
+      "id": "game_mode",
+      "name": "Windows 遊戲模式",
+      "current": "未設定（讀不到）",
+      "recommended": "開啟",
+      "ok": false,
+      "detail": "HKCU:\\Software\\Microsoft\\GameBar 沒有 AutoGameModeEnabled，通常代表從未開過遊戲模式或系統版本較舊。開一次遊戲或手動設定即可。",
+      "fixCommand": "Set-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\GameBar' -Name 'AutoGameModeEnabled' -Value 1 -Type DWord -Force"
+    }
+  ],
+  "findings": [
+    {
+      "id": "nic_errors",
+      "title": "網卡回報封包錯誤／丟棄（硬體層證據）",
+      "cause": "網卡驅動回報錯誤或丟棄，代表封包在「線材—接頭—port」這一段就壞了，不需要再猜 ISP。",
+      "severity": "critical",
+      "confidence": 0.9,
+      "category": "network",
+      "evidence": [
+        "乙太網路：輸入錯誤 0、輸出錯誤 0、輸入丟棄 1、輸出丟棄 0",
+        "錯誤／丟棄合計 1 次（累計值，持續增加才是問題）"
+      ],
+      "advice": "依序換：網路線 → switch port → 網卡 port；再更新網卡驅動。若換線後數字仍持續增加，網卡或 switch 可能已故障。"
+    },
+    {
+      "id": "config_issues",
+      "title": "有 2 項設定不符合建議",
+      "cause": "這些設定單獨不一定造成卡頓，但會放大其他問題（例如省電讓網卡瞬斷、TCP 設定讓重傳變慢）。",
+      "severity": "info",
+      "confidence": 0.76,
+      "category": "config",
+      "evidence": [
+        "Nagle 演算法（TcpAckFrequency / TCPNoDelay）：目前「未調整（使用預設）」，建議「保持預設」",
+        "修正指令：Get-ChildItem 'HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters\\Interfaces' | ForEach-Object { Set-ItemProperty -Path $_.PSPath -Name 'TcpAckFrequency' -Value 1 -Type DWord -Force; Set-ItemProperty -Path $_.PSPath -Name 'TCPNoDelay' -Value 1 -Type DWord -Force }",
+        "Windows 遊戲模式：目前「未設定（讀不到）」，建議「開啟」",
+        "修正指令：Set-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\GameBar' -Name 'AutoGameModeEnabled' -Value 1 -Type DWord -Force"
+      ],
+      "advice": "依上表逐項修正；修正後重新量測一次，比對 spike 數量是否下降。"
+    }
+  ],
+  "nics": [
+    {
+      "name": "乙太網路",
+      "description": "Realtek PCIe GbE Family Controller",
+      "speedMbps": 1000.0,
+      "inOctets": 91463348560,
+      "outOctets": 32256174559,
+      "inErrors": 0,
+      "outErrors": 0,
+      "inDiscards": 1,
+      "outDiscards": 0
+    }
+  ],
+  "notes": {
+    "icmp_limit": "ICMP 可能被 ISP 降級或封鎖，RTT 正常不代表遊戲封包正常。",
+    "lan_scope": "lan/gateway 目標只用來判斷區網內部（switch/線材/網卡）是否異常。"
+  }
+}
