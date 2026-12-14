@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-0352",
-    "build":  202612140352,
-    "publishedAt":  "2026-12-13T19:56:11Z",
-    "notes":  "mDNS 實例名當 hostname 來源（裝置自己取的名字最接近「誰在用」）、新增 spotify-connect；自動 commit 修正（git stderr 誤判）；安裝到固定路徑與桌面上捷徑",
+    "version":  "2026.12.14-2110",
+    "build":  202612142110,
+    "publishedAt":  "2026-12-14T13:14:40Z",
+    "notes":  "報告加 CPU 溫度／頻率（PDH，穩態 0.2ms/次，背景暖機避免首次 1 秒卡頓）與「機器環境」區塊（主機/使用者/OS build/CPU/RAM/主機板/GPU/電源計畫/是否管理員/時區/執行檔）；ThermalStats 溫度 min-avg-max 與疑似熱降頻判定；JSON 同步加 machine/thermal",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612140352/netdoc-202612140352-data.zip",
-                 "size":  3839995,
-                 "sha256":  "97fb9851477b21ebbc0d5a723a425481996e62a47cbfc0d82727ea15e487752b"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612142110/netdoc-202612142110-data.zip",
+                 "size":  3867984,
+                 "sha256":  "51dfe6fe7a1851e8b7bd90d24fe3b5fea8303faefbbc22ab0fd5541687eabb2f"
              },
     "full":  {
-                 "url":  "netdoc-202612140352-full.zip",
-                 "size":  12999984,
-                 "sha256":  "48e209a79b3a645b80f5e122e361ea552e3300f0995dd9cda4481d958a8f20a6"
+                 "url":  "netdoc-202612142110-full.zip",
+                 "size":  13027973,
+                 "sha256":  "47d4e1437d467d43625b3b829959a34ce411a44b79c4caef2996c1c841b94b93"
              }
 }
