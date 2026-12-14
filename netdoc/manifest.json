@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-2110",
-    "build":  202612142110,
-    "publishedAt":  "2026-12-14T13:14:40Z",
-    "notes":  "報告加 CPU 溫度／頻率（PDH，穩態 0.2ms/次，背景暖機避免首次 1 秒卡頓）與「機器環境」區塊（主機/使用者/OS build/CPU/RAM/主機板/GPU/電源計畫/是否管理員/時區/執行檔）；ThermalStats 溫度 min-avg-max 與疑似熱降頻判定；JSON 同步加 machine/thermal",
+    "version":  "2026.12.14-2248",
+    "build":  202612142248,
+    "publishedAt":  "2026-12-14T14:51:48Z",
+    "notes":  "報告新增 CPU 溫度折線圖（自動縮放、缺值斷線、標最高點）；「已儲存」訊息加 ✕ 關閉鍵（原本只能按「開啟」）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612142110/netdoc-202612142110-data.zip",
-                 "size":  3867984,
-                 "sha256":  "51dfe6fe7a1851e8b7bd90d24fe3b5fea8303faefbbc22ab0fd5541687eabb2f"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612142248/netdoc-202612142248-data.zip",
+                 "size":  3870934,
+                 "sha256":  "2ad03106a7f8fa333ccd1cda99deea908df5c3d7dedc2064fc415607dd07805d"
              },
     "full":  {
-                 "url":  "netdoc-202612142110-full.zip",
-                 "size":  13027973,
-                 "sha256":  "47d4e1437d467d43625b3b829959a34ce411a44b79c4caef2996c1c841b94b93"
+                 "url":  "netdoc-202612142248-full.zip",
+                 "size":  13030922,
+                 "sha256":  "381cd8a527954851d50fe0f9efee9336a268f9213e1b2805b9130b454970898b"
              }
 }
