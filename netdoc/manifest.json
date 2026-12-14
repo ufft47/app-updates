@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-2248",
-    "build":  202612142248,
-    "publishedAt":  "2026-12-14T14:51:48Z",
-    "notes":  "報告新增 CPU 溫度折線圖（自動縮放、缺值斷線、標最高點）；「已儲存」訊息加 ✕ 關閉鍵（原本只能按「開啟」）",
+    "version":  "2026.12.14-2259",
+    "build":  202612142259,
+    "publishedAt":  "2026-12-14T15:03:43Z",
+    "notes":  "首頁即時圖表：新增 CPU 溫度走勢卡（°C、門檻 90 虛線）；本機資源加記憶體 %；RTT 圖加各目標「基線」虛線與統計列（現在/平均/p95/抖動/丟包）；ChartSeries 支援虛線、線寬、圖例開關",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612142248/netdoc-202612142248-data.zip",
-                 "size":  3870934,
-                 "sha256":  "2ad03106a7f8fa333ccd1cda99deea908df5c3d7dedc2064fc415607dd07805d"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612142259/netdoc-202612142259-data.zip",
+                 "size":  3874378,
+                 "sha256":  "9de4a9df995c0e8b31b0a947043c8dda09ed9a842fa440ebe0289255680943fa"
              },
     "full":  {
-                 "url":  "netdoc-202612142248-full.zip",
-                 "size":  13030922,
-                 "sha256":  "381cd8a527954851d50fe0f9efee9336a268f9213e1b2805b9130b454970898b"
+                 "url":  "netdoc-202612142259-full.zip",
+                 "size":  13034365,
+                 "sha256":  "2b60ecc7adf540c694c5caec988a705414f680e34b74215057dfd9bcbdc2e2c5"
              }
 }
