@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.16-0239",
-    "build":  202612160239,
-    "publishedAt":  "2026-12-15T18:43:57Z",
-    "notes":  "診斷「執行修正」按鈕＋修正歷史（fix_history.jsonl）＋自動產生的回復指令與「回復」按鈕；runner 加系統匣圖示（右鍵：開啟主視窗／結束程式）",
+    "version":  "2026.12.16-0251",
+    "build":  202612160251,
+    "publishedAt":  "2026-12-15T18:55:59Z",
+    "notes":  "常駐模式按 X 改為隱藏視窗（SW_HIDE）只留系統匣圖示；更新常駐說明文字",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612160239/netdoc-202612160239-data.zip",
-                 "size":  3899139,
-                 "sha256":  "0ca555014579bb9d1f2c2a6cc0f8f1d909b53579d90a9b2a58f2cfb6c68fbed5"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612160251/netdoc-202612160251-data.zip",
+                 "size":  3899186,
+                 "sha256":  "dd8bf4c192885d9426b9b9fc5dcf0d583505a1cca92253fd967e0665678bb2ac"
              },
     "full":  {
-                 "url":  "netdoc-202612160239-full.zip",
-                 "size":  13059861,
-                 "sha256":  "8abc09752b88005c10eca88558b95f79a7223aac8f7947176bbcc2045055b2cc"
+                 "url":  "netdoc-202612160251-full.zip",
+                 "size":  13059914,
+                 "sha256":  "928fe8e974bba88e0611dc285da7b2b81af7ed284f4ea730e0a0f1ac5645765c"
              }
 }
