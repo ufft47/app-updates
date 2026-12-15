@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.14-2259",
-    "build":  202612142259,
-    "publishedAt":  "2026-12-14T15:03:43Z",
-    "notes":  "首頁即時圖表：新增 CPU 溫度走勢卡（°C、門檻 90 虛線）；本機資源加記憶體 %；RTT 圖加各目標「基線」虛線與統計列（現在/平均/p95/抖動/丟包）；ChartSeries 支援虛線、線寬、圖例開關",
+    "version":  "2026.12.16-0239",
+    "build":  202612160239,
+    "publishedAt":  "2026-12-15T18:43:57Z",
+    "notes":  "診斷「執行修正」按鈕＋修正歷史（fix_history.jsonl）＋自動產生的回復指令與「回復」按鈕；runner 加系統匣圖示（右鍵：開啟主視窗／結束程式）",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612142259/netdoc-202612142259-data.zip",
-                 "size":  3874378,
-                 "sha256":  "9de4a9df995c0e8b31b0a947043c8dda09ed9a842fa440ebe0289255680943fa"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612160239/netdoc-202612160239-data.zip",
+                 "size":  3899139,
+                 "sha256":  "0ca555014579bb9d1f2c2a6cc0f8f1d909b53579d90a9b2a58f2cfb6c68fbed5"
              },
     "full":  {
-                 "url":  "netdoc-202612142259-full.zip",
-                 "size":  13034365,
-                 "sha256":  "2b60ecc7adf540c694c5caec988a705414f680e34b74215057dfd9bcbdc2e2c5"
+                 "url":  "netdoc-202612160239-full.zip",
+                 "size":  13059861,
+                 "sha256":  "8abc09752b88005c10eca88558b95f79a7223aac8f7947176bbcc2045055b2cc"
              }
 }
