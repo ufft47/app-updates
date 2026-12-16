@@ -2,19 +2,19 @@
     "schema":  1,
     "app":  "netdoc",
     "platform":  "windows-x64",
-    "version":  "2026.12.16-0251",
-    "build":  202612160251,
-    "publishedAt":  "2026-12-15T18:55:59Z",
-    "notes":  "常駐模式按 X 改為隱藏視窗（SW_HIDE）只留系統匣圖示；更新常駐說明文字",
+    "version":  "2026.12.16-1807",
+    "build":  202612161807,
+    "publishedAt":  "2026-12-16T10:11:18Z",
+    "notes":  "新增自動更新：啟動後 20 秒與每 6 小時背景檢查→背景下載驗證→下次啟動自動套用（main 開 UI 前套用已驗證 zip）；設定「自動更新」開關＋資源成本；主頁更新圖示/對話框顯示已下載待套用並可立即套用",
     "scope":  "data",
     "file":  {
-                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612160251/netdoc-202612160251-data.zip",
-                 "size":  3899186,
-                 "sha256":  "dd8bf4c192885d9426b9b9fc5dcf0d583505a1cca92253fd967e0665678bb2ac"
+                 "url":  "https://github.com/ufft47/app-updates/releases/download/netdoc-202612161807/netdoc-202612161807-data.zip",
+                 "size":  3905957,
+                 "sha256":  "37f8e21faad48c2ec98e0c3a95b7960ad562dcba3614fbb7244bdc3ac52472b9"
              },
     "full":  {
-                 "url":  "netdoc-202612160251-full.zip",
-                 "size":  13059914,
-                 "sha256":  "928fe8e974bba88e0611dc285da7b2b81af7ed284f4ea730e0a0f1ac5645765c"
+                 "url":  "netdoc-202612161807-full.zip",
+                 "size":  13066686,
+                 "sha256":  "a4ab181c900966c357e1fe616ba56c14717eeb773765e144af00c3851bdc3e27"
              }
 }
